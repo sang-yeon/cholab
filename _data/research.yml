@@ -9,7 +9,7 @@ intro_text:
 
 sections:
   - question: "Question 1. How can we understand the dynamic complexity of living systems?"
-    image: "research3.png"
+    image: "research1.png"
     text:
       - "Living systems are remarkably complex and dynamic. Even genetically similar cells can exhibit dramatically different behaviors, and their identities, functions, and interactions continuously evolve over time."
       - "We aim to understand this biological complexity by developing next-generation approaches for longitudinal and highly multiplexed single-cell analysis."
@@ -27,7 +27,7 @@ sections:
       - "Our long-term vision is to establish a stronger connection between experimental biology and computational science, enabling new ways to investigate biological questions and accelerate scientific discovery."
 
   - question: "Question 3. What are the fundamental limits of light and photonic technologies?"
-    image: "research1.png"
+    image: "research3.png"
     text:
       - "How small can a laser be? How strongly can light interact with matter? What new physical phenomena emerge when optical systems approach their fundamental limits?"
       - "We investigate these questions through nanophotonics, semiconductor physics, plasmonics, materials engineering, and advanced nanofabrication."
