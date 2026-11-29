@@ -1,37 +1,28 @@
 page_title: "Research"
 
-intro_title: "Exploring Life and Light Beyond Conventional Limits"
+intro_title: "Exploring Life, Light, and Computation"
 
 intro_text:
-  - "At the Cho Lab, we explore fundamental questions in biology and physics by developing technologies at the intersection of bioengineering, photonics, semiconductor science, and artificial intelligence."
-  - "Our mission is to understand the complexity of living systems, uncover new physical phenomena, and translate scientific discoveries into transformative technologies for human health and future photonic systems."
-  - "From individual molecules and living cells to nanoscale photonic devices, we seek to observe, understand, and engineer systems beyond the limits of conventional technologies."
+  - "Driven by curiosity and creativity, we explore fundamental questions in biology, photonics, and computing to advance science, engineering, and medicine."
 
 sections:
-  - question: "Question 1. How can we understand the dynamic complexity of living systems?"
+  - question: "Question 1. Can we follow the life of a single cell?"
     image: "research1.png"
     text:
-      - "Living systems are remarkably complex and dynamic. Even genetically similar cells can exhibit dramatically different behaviors, and their identities, functions, and interactions continuously evolve over time."
-      - "We aim to understand this biological complexity by developing next-generation approaches for longitudinal and highly multiplexed single-cell analysis."
-      - "Our research explores how cellular behaviors, molecular states, and interactions shape biological processes in cancer, immunotherapy, stem cell biology, neuroscience, and tissue development."
-      - "We investigate living systems across multiple scales, from individual cells to complex multicellular environments, including organoids and engineered tissue models."
-      - "By integrating innovative optical technologies with experimental biology and molecular analysis, we seek to uncover fundamental biological mechanisms and contribute to the development of more effective and personalized therapies."
+      - "Life is a continuous process, yet most single-cell technologies capture only snapshots."
+      - "We develop technologies to follow individual cells over time, revealing how they migrate, interact, divide, and determine their fate."
+      - "Our goal is to uncover the dynamic mechanisms underlying health and disease."
 
-  - question: "Question 2. How can we see, understand, and predict what is currently inaccessible?"
+  - question: "Question 2. How small can a laser be?"
     image: "research2.png"
     text:
-      - "Many important biological phenomena remain inaccessible because of the limitations of existing imaging and analytical technologies."
-      - "We develop advanced optical microscopy, imaging instrumentation, computational imaging, and intelligent analytical tools to investigate living systems with unprecedented levels of detail, scale, and continuity."
-      - "Our research integrates optical hardware, computational methods, and artificial intelligence to extract meaningful biological information from complex and multidimensional datasets."
-      - "Beyond observing biological systems, we explore computational and predictive models that can help us understand how living systems behave and respond to changes."
-      - "Our long-term vision is to establish a stronger connection between experimental biology and computational science, enabling new ways to investigate biological questions and accelerate scientific discovery."
+      - "Laser miniaturization opens new regimes of light–matter interaction."
+      - "Building on our pioneering work on half-wavelength nanolasers, we explore the fundamental limits of light confinement."
+      - "We seek to discover new physics and create next-generation photonic technologies."
 
-  - question: "Question 3. What are the fundamental limits of light and photonic technologies?"
+  - question: "Question 3. Can we compute the complexity of nature?"
     image: "research3.png"
     text:
-      - "How small can a laser be? How strongly can light interact with matter? What new physical phenomena emerge when optical systems approach their fundamental limits?"
-      - "We investigate these questions through nanophotonics, semiconductor physics, plasmonics, materials engineering, and advanced nanofabrication."
-      - "Our recent work has demonstrated half-wave plasmonic nanolasers and pushed laser miniaturization toward the fundamental localization limit, including a device with an estimated length of approximately 115 nm emitting at 730 nm."
-      - "Building on these discoveries, we explore new regimes of light-matter interaction and seek to overcome conventional limitations in photonic device size, efficiency, and functionality."
-      - "We envision nanoscale photonic technologies as fundamental building blocks for future optical sensing, imaging, information processing, communication, and biomedical applications."
-      - "Our goal is not only to develop smaller photonic devices but also to discover new physical principles and establish technological capabilities that are currently unavailable."
+      - "Can we understand, predict, and engineer complex systems through computation?"
+      - "We integrate experimental science, artificial intelligence, and computational modeling to learn from data and predict system dynamics."
+      - "Our goal is to turn scientific understanding into predictive and engineering capabilities."
