@@ -1211,3 +1211,45 @@ figcaption,
 .alumni-only .team-photo-toggle {
   display: none !important;
 }
+/* Research page - larger figures */
+
+.research-section {
+  gap: 28px;
+  align-items: center;
+}
+
+.research-text {
+  flex: 1;
+  min-width: 0;
+}
+
+.research-image-wrap {
+  flex: 0 0 55%;
+  max-width: 650px;
+}
+
+.research-image {
+  width: 100%;
+  height: auto;
+  object-fit: contain;
+  border-radius: 8px !important;
+}
+
+/* Mobile layout */
+
+@media screen and (max-width: 768px) {
+  .research-section {
+    flex-direction: column;
+    gap: 20px;
+  }
+
+  .research-text {
+    width: 100%;
+  }
+
+  .research-image-wrap {
+    flex: 0 0 auto;
+    width: 100%;
+    max-width: 100%;
+  }
+}
