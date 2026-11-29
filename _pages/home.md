@@ -1,16 +1,18 @@
 ---
 title: "Cho Lab - Home"
 layout: homelay
-excerpt: "Creative Nanobiophotonics Laboratory"
+excerpt: "Creative Nanobiophotonics & Computing Laboratory"
 sitemap: false
 permalink: /
 ---
 
-# Welcome to the Creative Nanobiophotonics Laboratory
+# Welcome to the Creative Nanobiophotonics & Computing Laboratory
 
-We are trailblazers on a mission to drive medicine and photonics forward in the service of humanity.
+We are driven by curiosity and creativity, with a mission to advance science, engineering, and medicine in the service of humanity.
 
-Our current focus is on nanolasers, which hold transformative potential across diverse fields—from high-performance photonic devices to advanced medical discoveries—through their coherence, speed-of-light operation, and multiplexing capability.
+Our research lies at the intersection of biology, photonics, and computation. We develop innovative technologies for longitudinal single-cell studies, explore the fundamental limits of nanolasers and light–matter interactions, and advance computational approaches to understanding complex biological and physical systems.
+
+By bringing together experimental biology, optical engineering, semiconductor science, and artificial intelligence, we aim to uncover new scientific principles and create transformative technologies for human health and beyond.
 
 <div class="home-carousel-wrapper" markdown="0">
 
