@@ -1,30 +1,37 @@
 page_title: "Research"
 
-intro_title: "Nanobiophotonic Research"
+intro_title: "Exploring Life and Light Beyond Conventional Limits"
 
 intro_text:
-  - "Our research focuses on developing creative nanobiophotonic tools that harness the multiplexing power of light to study dynamic biological systems and advance biomedical and semiconductor photonic technologies. Currently, our work centers on nanolaser technologies as a powerful platform for realizing this broader vision."
+  - "At the Cho Lab, we explore fundamental questions in biology and physics by developing technologies at the intersection of bioengineering, photonics, semiconductor science, and artificial intelligence."
+  - "Our mission is to understand the complexity of living systems, uncover new physical phenomena, and translate scientific discoveries into transformative technologies for human health and future photonic systems."
+  - "From individual molecules and living cells to nanoscale photonic devices, we seek to observe, understand, and engineer systems beyond the limits of conventional technologies."
 
 sections:
-  - question: "Question 1. How small can a laser be?"
-    image: "research1.png"
-    text:
-      - "Miniaturizing lasers represents a Moore’s law–like scaling in photonics, enabling fascinating light–matter interactions and opening new frontiers in on-chip integration and bioapplications."
-      - "We have recently demonstrated the world’s smallest laser and the first half-wavelength laser, with a physical size as small as 190 nm, emitting coherent light at 1200 nm."
-      - "These breakthroughs have been made possible through significant advancements in plasmonics, semiconductor materials, and nanofabrication techniques."
-      - "We are now taking on the challenge of pushing beyond the fundamental diffraction limit of laser size."
-
-  - question: "Question 2. How can nanolasers contribute to improving human health?"
+  - question: "Question 1. How can we understand the dynamic complexity of living systems?"
     image: "research3.png"
     text:
-      - "The primary goal of our research is to help people in need. Nanolasers are promising light sources for studying inherently complex biological systems—but what makes them special?"
-      - "Their tunable and narrowband stimulated emission provides clear advantages over conventional probes such as green fluorescent proteins and quantum dots."
-      - "By seamlessly integrating into biological environments, nanolasers have the potential to enhance our ability to study, monitor, and ultimately improve human health."
-      - "Our research seeks to explore these possibilities and push the boundaries of what photonics can achieve for health and medicine."
+      - "Living systems are remarkably complex and dynamic. Even genetically similar cells can exhibit dramatically different behaviors, and their identities, functions, and interactions continuously evolve over time."
+      - "We aim to understand this biological complexity by developing next-generation approaches for longitudinal and highly multiplexed single-cell analysis."
+      - "Our research explores how cellular behaviors, molecular states, and interactions shape biological processes in cancer, immunotherapy, stem cell biology, neuroscience, and tissue development."
+      - "We investigate living systems across multiple scales, from individual cells to complex multicellular environments, including organoids and engineered tissue models."
+      - "By integrating innovative optical technologies with experimental biology and molecular analysis, we seek to uncover fundamental biological mechanisms and contribute to the development of more effective and personalized therapies."
 
-  - question: "Question 3. How can nanolasers shape the future of photonics?"
+  - question: "Question 2. How can we see, understand, and predict what is currently inaccessible?"
     image: "research2.png"
     text:
-      - "Nanolasers can serve as fundamental building blocks for next-generation photonic devices, enabling unprecedented levels of miniaturization, speed, and energy efficiency."
-      - "Their ability to confine light at the nanoscale opens transformative opportunities in on-chip optical communication, quantum technologies, and biomedical sensing."
-      - "By integrating these nanoscale light sources into a wide range of electronic and photonic systems, we aim to revolutionize how light is generated, manipulated, and utilized—pushing beyond the performance limits of today’s technologies."
+      - "Many important biological phenomena remain inaccessible because of the limitations of existing imaging and analytical technologies."
+      - "We develop advanced optical microscopy, imaging instrumentation, computational imaging, and intelligent analytical tools to investigate living systems with unprecedented levels of detail, scale, and continuity."
+      - "Our research integrates optical hardware, computational methods, and artificial intelligence to extract meaningful biological information from complex and multidimensional datasets."
+      - "Beyond observing biological systems, we explore computational and predictive models that can help us understand how living systems behave and respond to changes."
+      - "Our long-term vision is to establish a stronger connection between experimental biology and computational science, enabling new ways to investigate biological questions and accelerate scientific discovery."
+
+  - question: "Question 3. What are the fundamental limits of light and photonic technologies?"
+    image: "research1.png"
+    text:
+      - "How small can a laser be? How strongly can light interact with matter? What new physical phenomena emerge when optical systems approach their fundamental limits?"
+      - "We investigate these questions through nanophotonics, semiconductor physics, plasmonics, materials engineering, and advanced nanofabrication."
+      - "Our recent work has demonstrated half-wave plasmonic nanolasers and pushed laser miniaturization toward the fundamental localization limit, including a device with an estimated length of approximately 115 nm emitting at 730 nm."
+      - "Building on these discoveries, we explore new regimes of light-matter interaction and seek to overcome conventional limitations in photonic device size, efficiency, and functionality."
+      - "We envision nanoscale photonic technologies as fundamental building blocks for future optical sensing, imaging, information processing, communication, and biomedical applications."
+      - "Our goal is not only to develop smaller photonic devices but also to discover new physical principles and establish technological capabilities that are currently unavailable."
