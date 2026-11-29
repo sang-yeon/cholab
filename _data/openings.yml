@@ -5,26 +5,27 @@ hero_image:
   alt: "Illustration of Cho Lab members working together in a research laboratory"
 
 intro:
-  - "The Cho Lab has a clear mission: your happiness and success as a scientist and engineer are our team’s priority. We are committed to creating an environment where you can thrive, both personally and professionally."
-  - "We are looking for highly motivated and passionate postdoctoral fellows, graduate students, and undergraduate researchers to join our lab in the following areas:"
+  - "The Cho Lab has a clear mission: your happiness and success as a scientist and engineer are our team's priority. We are committed to creating a supportive and collaborative environment where you can thrive, both personally and professionally."
+  - "We are actively recruiting highly motivated postdoctoral fellows and graduate students in the following research areas:"
 
 positions:
-  - title: "Area 1. Optical Microscopy and Hardware / Artificial Intelligence (AI)"
-    text: "Candidates with expertise in hardware development for advanced optical and imaging systems, computational imaging, or the physics of AI are encouraged to apply."
+  - title: "Area 1. Biology / Bioengineering"
+    text: "Candidates with expertise in cell and molecular biology, cancer biology, immunology, immunotherapy, stem cell biology, organoids, tissue engineering, or single-cell analysis are strongly encouraged to apply. We are particularly interested in researchers who are passionate about addressing fundamental biological questions using emerging technologies. Prior experience in optics or engineering is not required."
 
-  - title: "Area 2. Nanophotonics / Semiconductors / Photonic Hardware"
-    text: "Candidates with a strong background in device fabrication, materials chemistry and engineering, simulations, nanophotonics, semiconductor photonics, or quantum engineering are encouraged to apply."
+  - title: "Area 2. Optical Microscopy / Imaging / Artificial Intelligence"
+    text: "Candidates with expertise in advanced optical microscopy, optical instrumentation, imaging system development, computational imaging, artificial intelligence, or machine learning are encouraged to apply."
 
-  - title: "Area 3. Bioengineering"
-    text: "Candidates with experience in single-cell analysis, tissue engineering, cell biology, and diverse biological research fields are also encouraged to apply."
+  - title: "Area 3. Nanophotonics / Semiconductors / Photonic Hardware"
+    text: "Candidates with expertise in nanophotonics, semiconductor physics, device fabrication, materials chemistry and engineering, electromagnetic simulations, or quantum photonics are encouraged to apply."
 
 application:
   heading: "How to Apply"
-  text: "To express your interest, please email Prof. Cho with the following materials:"
+  text: "Interested candidates are invited to email Prof. Cho with the following materials:"
   materials:
-    - "Your CV"
-    - "A cover letter outlining your past research, future research goals, career plan, and contact information for three references"
-  closing: "We look forward to hearing from you!"
+    - "Curriculum vitae (CV)"
+    - "A cover letter describing your previous research, future research interests, and career goals"
+    - "Contact information for three references"
+  closing: "We welcome applicants from diverse scientific and engineering backgrounds and look forward to hearing from you!"
 
 contact:
   name: "Sangyeon (Fred) Cho"
