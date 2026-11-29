@@ -3,26 +3,20 @@ page_title: "Research"
 intro_title: "Exploring Life, Light, and Computation"
 
 intro_text:
-  - "Driven by curiosity and creativity, we explore fundamental questions in biology, photonics, and computing to advance science, engineering, and medicine."
+  - "Driven by curiosity and creativity, we explore fundamental questions at the intersection of biology, photonics, and computing, with the mission of advancing science, engineering, and medicine."
 
 sections:
   - question: "Question 1. Can we follow the life of a single cell?"
     image: "research1.png"
     text:
-      - "Life is a continuous process, yet most single-cell technologies capture only snapshots."
-      - "We develop technologies to follow individual cells over time, revealing how they migrate, interact, divide, and determine their fate."
-      - "Our goal is to uncover the dynamic mechanisms underlying health and disease."
+      - "Life is dynamic, yet most single-cell technologies capture only snapshots. To bridge this gap, we develop innovative technologies to follow individual cells over time, revealing how they migrate, interact, divide, and determine their fate. Through this longitudinal perspective, we aim to uncover the fundamental mechanisms underlying health and disease."
 
   - question: "Question 2. How small can a laser be?"
     image: "research2.png"
     text:
-      - "Laser miniaturization opens new regimes of light–matter interaction."
-      - "Building on our pioneering work on half-wavelength nanolasers, we explore the fundamental limits of light confinement."
-      - "We seek to discover new physics and create next-generation photonic technologies."
+      - "The miniaturization of lasers opens new frontiers in light–matter interactions. Building on our pioneering work on half-wavelength nanolasers, we push the fundamental limits of light confinement to explore new physical phenomena and create unconventional photonic technologies for the future."
 
   - question: "Question 3. Can we compute the complexity of nature?"
     image: "research3.png"
     text:
-      - "Can we understand, predict, and engineer complex systems through computation?"
-      - "We integrate experimental science, artificial intelligence, and computational modeling to learn from data and predict system dynamics."
-      - "Our goal is to turn scientific understanding into predictive and engineering capabilities."
+      - "Nature exhibits remarkable complexity that experiments alone cannot fully capture. By integrating experimental science, artificial intelligence, and computational modeling, we seek to understand and predict the behavior of complex biological and physical systems. Ultimately, we aim to move beyond observing nature toward engineering its function."
