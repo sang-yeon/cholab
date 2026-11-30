@@ -43,10 +43,11 @@ permalink: /openings/
 
 <div class="openings-side-panel">
 {% if site.data.openings.hero_image %}
-<div class="openings-hero-square">
-<img src="{{ site.url }}{{ site.baseurl }}/images/openings/{{ site.data.openings.hero_image.file }}"
-     alt="{{ site.data.openings.hero_image.alt | default: 'Cho Lab group illustration' | escape }}">
-</div>
+{% assign team_image_url = site.data.openings.hero_image.file | prepend: '/images/openings/' | prepend: site.baseurl | prepend: site.url %}
+<a class="openings-team-portrait" href="{{ team_image_url }}" aria-label="View the full-size Cho Lab team illustration">
+<img src="{{ team_image_url }}" width="1448" height="1086"
+     alt="{{ site.data.openings.hero_image.alt | escape }}">
+</a>
 {% endif %}
 </div>
 
