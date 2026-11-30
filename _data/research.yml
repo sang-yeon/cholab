@@ -8,15 +8,24 @@ intro_text:
 sections:
   - question: "Question 1. Can we follow the life of a single cell?"
     image: "research1.png"
+    image_width: 1880
+    image_height: 1128
+    image_alt: "A single cell tracked through migration, interaction, division, and fate."
     text:
       - "Life is dynamic, yet most single-cell technologies capture only snapshots. To bridge this gap, we develop innovative technologies to follow individual cells over time, revealing how they migrate, interact, divide, and determine their fate. Through this longitudinal perspective, we aim to uncover the fundamental mechanisms underlying health and disease."
 
   - question: "Question 2. How small can a laser be?"
     image: "research2.png"
+    image_width: 1864
+    image_height: 864
+    image_alt: "Laser cavity sizes from a meter-scale gas laser to a half-wavelength nanolaser."
     text:
       - "The miniaturization of lasers opens new frontiers in light–matter interactions. Building on our pioneering work on half-wavelength nanolasers, we push the fundamental limits of light confinement to explore new physical phenomena and create unconventional photonic technologies for the future."
 
   - question: "Question 3. Can we compute the complexity of nature?"
     image: "research3.png"
+    image_width: 1816
+    image_height: 740
+    image_alt: "Observation, learning, simulation, and design in an iterative experimental workflow."
     text:
       - "Nature exhibits remarkable complexity that experiments alone cannot fully capture. By integrating experimental science, artificial intelligence, and computational modeling, we seek to understand and predict the behavior of complex biological and physical systems. Ultimately, we aim to move beyond observing nature toward engineering its function."

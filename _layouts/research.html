@@ -1,45 +1,28 @@
 ---
-title: "Cho Lab - Research"
 layout: textlay
-excerpt: "Cho Lab -- Research"
-sitemap: false
-permalink: /research/
 ---
 
 <div class="research-page">
+  <h1 class="research-intro-title">{{ site.data.research.intro_title }}</h1>
+  {% for paragraph in site.data.research.intro_text %}
+  <p class="research-intro-text">{{ paragraph }}</p>
+  {% endfor %}
 
-<h1 class="research-title">Research</h1>
-
-<h2 class="research-intro-title">{{ site.data.research.intro_title }}</h2>
-
-{% for paragraph in site.data.research.intro_text %}
-<p class="research-intro-text">{{ paragraph }}</p>
-{% endfor %}
-
-{% for section in site.data.research.sections %}
-
-<div class="research-section">
-
-<div class="research-text">
-
-<h2>{{ section.question }}</h2>
-
-{% for paragraph in section.text %}
-<p>{{ paragraph }}</p>
-{% endfor %}
-
-</div>
-
-{% if section.image %}
-<div class="research-image-wrap">
-<img class="research-image"
-     src="{{ site.url }}{{ site.baseurl }}/images/research/{{ section.image }}"
-     alt="">
-</div>
-{% endif %}
-
-</div>
-
-{% endfor %}
-
+  {% for section in site.data.research.sections %}
+  <section class="research-section">
+    <div class="research-text">
+      <h2>{{ section.question }}</h2>
+      {% for paragraph in section.text %}
+      <p>{{ paragraph }}</p>
+      {% endfor %}
+    </div>
+    {% if section.image %}
+    {% assign image_url = section.image | prepend: '/images/research/' | prepend: site.baseurl | prepend: site.url %}
+    <a class="research-image-wrap" href="{{ image_url }}" aria-label="View full-size figure: {{ section.image_alt | escape }}">
+      <img class="research-image" src="{{ image_url }}" alt="{{ section.image_alt | escape }}"
+           width="{{ section.image_width }}" height="{{ section.image_height }}">
+    </a>
+    {% endif %}
+  </section>
+  {% endfor %}
 </div>
