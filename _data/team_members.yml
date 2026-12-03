@@ -45,6 +45,7 @@
 - name: Diego Diaz Rivera
   photo: diego.jpeg
   hover_photo: diego_fun.png
+  photo_position: "center 10%"
   info: Undergraduate Researcher (2026-current, Rice ’28, U1)
   number_educ: 1
   education1: "Bioengineering, Minor in Digital Health"
