@@ -42,6 +42,13 @@
   number_educ: 1
   education1: "Physics and Mathematics"
 
+- name: Diego Diaz Rivera
+  photo: diego.jpeg
+  hover_photo: diego_fun.png
+  info: Undergraduate Researcher (2026-current, Rice ’28, U1)
+  number_educ: 1
+  education1: "Bioengineering, Minor in Digital Health"
+
 - name: Jada Kim
   photo: jada_kim.jpg
   hover_photo: jada_kim_fun.png
