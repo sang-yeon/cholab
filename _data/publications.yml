@@ -266,9 +266,15 @@
   link: "https://www.nature.com/articles/srep01208"
   pdf: "papers/cho_scirep_2013.pdf"
   extra_links:
-    - label: "KAIST’s “King of Curiosity” Strikes Again with Nature Publication"
-      short_label: "KAIST feature"
+    - label: "HelloDD · KAIST undergraduate research on super-resolution microscopy (Korean)"
+      short_label: "HelloDD (KO)"
       url: "https://www.hellodd.com/news/articleView.html?idxno=40665"
+    - label: "Newsis · KAIST student develops super-resolution optical imaging technique (Korean, 2013)"
+      short_label: "Newsis (KO)"
+      url: "https://mobile.newsis.com/view/NISX20130205_0011818225"
+    - label: "KAIST News · 2026 feature on the streetlight that inspired the microscope (English)"
+      short_label: "KAIST Feature (EN, 2026)"
+      url: "https://news.kaist.ac.kr/newsen/html/news/?mode=V&mng_no=65530"
 
 - year: "2012"
   title: "Optical Imaging Techniques for the Study of Malaria"
