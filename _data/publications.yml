@@ -127,8 +127,8 @@
   title: "Submicrometer Perovskite Plasmonic Lasers at Room Temperature"
   thumbnail: "images/publications/cho-sciadv-2021.jpg"
   thumbnail_alt: "Perovskite cube and plate on gold substrates"
-  list_image: "images/publications/cho-sciadv-2021-photoluminescence.png"
-  list_alt: "Two-photon photoluminescence from a perovskite microplate on gold (Fig. 7A)"
+  list_image: "images/publications/cho-sciadv-2021-modes.jpg"
+  list_panel: { x: 118, y: 10, w: 429, h: 452, source_width: 590, alt: "Two lasing peaks from a submicrometer perovskite laser (Fig. 1B)" }
   authors: "<strong>S. Cho</strong>, Y. Yang, M. Soljačić, S. H. Yun."
   journal_name: "Science Advances"
   journal_info: "7, eabf3362."
@@ -155,7 +155,8 @@
   title: "Poly(catecholamine) Coated CsPbBr3 Perovskite Microlasers: Lasing in Water and Biofunctionalization"
   thumbnail: "images/publications/cho-afm-2021.jpg"
   thumbnail_alt: "Bright-field and fluorescence images of microcrystals and their suspension under UV light"
-  list_panel: { x: 14, y: 216, w: 214, h: 192, source_width: 848, alt: "Green emission from a coated perovskite microcrystal" }
+  list_image: "images/publications/cho-afm-2021-coated-cube.png"
+  list_alt: "Green perovskite microcube surrounded by a fluorescent yellow lipid bilayer (Fig. 4b)"
   authors: "<strong>S. Cho</strong>, S. H. Yun."
   journal_name: "Advanced Functional Materials"
   journal_info: "31(27), 2101902."
