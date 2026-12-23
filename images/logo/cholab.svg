@@ -1,0 +1,136 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1155 240" width="1155" height="240" role="img" aria-labelledby="title">
+  <title id="title">Cho Lab — Creative Nanobiophotonics &amp; Computing Laboratory</title>
+  <metadata><![CDATA[Copyright 2020 The Jost Project Authors (https://github.com/indestructible-type)
+
+This Font Software is licensed under the SIL Open Font License, Version 1.1.
+This license is copied below, and is also available with a FAQ at:
+http://scripts.sil.org/OFL
+
+
+-----------------------------------------------------------
+SIL OPEN FONT LICENSE Version 1.1 - 26 February 2007
+-----------------------------------------------------------
+
+PREAMBLE
+The goals of the Open Font License (OFL) are to stimulate worldwide
+development of collaborative font projects, to support the font creation
+efforts of academic and linguistic communities, and to provide a free and
+open framework in which fonts may be shared and improved in partnership
+with others.
+
+The OFL allows the licensed fonts to be used, studied, modified and
+redistributed freely as long as they are not sold by themselves. The
+fonts, including any derivative works, can be bundled, embedded, 
+redistributed and/or sold with any software provided that any reserved
+names are not used by derivative works. The fonts and derivatives,
+however, cannot be released under any other type of license. The
+requirement for fonts to remain under this license does not apply
+to any document created using the fonts or their derivatives.
+
+DEFINITIONS
+"Font Software" refers to the set of files released by the Copyright
+Holder(s) under this license and clearly marked as such. This may
+include source files, build scripts and documentation.
+
+"Reserved Font Name" refers to any names specified as such after the
+copyright statement(s).
+
+"Original Version" refers to the collection of Font Software components as
+distributed by the Copyright Holder(s).
+
+"Modified Version" refers to any derivative made by adding to, deleting,
+or substituting -- in part or in whole -- any of the components of the
+Original Version, by changing formats or by porting the Font Software to a
+new environment.
+
+"Author" refers to any designer, engineer, programmer, technical
+writer or other person who contributed to the Font Software.
+
+PERMISSION & CONDITIONS
+Permission is hereby granted, free of charge, to any person obtaining
+a copy of the Font Software, to use, study, copy, merge, embed, modify,
+redistribute, and sell modified and unmodified copies of the Font
+Software, subject to the following conditions:
+
+1) Neither the Font Software nor any of its individual components,
+in Original or Modified Versions, may be sold by itself.
+
+2) Original or Modified Versions of the Font Software may be bundled,
+redistributed and/or sold with any software, provided that each copy
+contains the above copyright notice and this license. These can be
+included either as stand-alone text files, human-readable headers or
+in the appropriate machine-readable metadata fields within text or
+binary files as long as those fields can be easily viewed by the user.
+
+3) No Modified Version of the Font Software may use the Reserved Font
+Name(s) unless explicit written permission is granted by the corresponding
+Copyright Holder. This restriction only applies to the primary font name as
+presented to the users.
+
+4) The name(s) of the Copyright Holder(s) or the Author(s) of the Font
+Software shall not be used to promote, endorse or advertise any
+Modified Version, except to acknowledge the contribution(s) of the
+Copyright Holder(s) and the Author(s) or with their explicit written
+permission.
+
+5) The Font Software, modified or unmodified, in part or in whole,
+must be distributed entirely under this license, and must not be
+distributed under any other license. The requirement for fonts to
+remain under this license does not apply to any document created
+using the Font Software.
+
+TERMINATION
+This license becomes null and void if any of the above conditions are
+not met.
+
+DISCLAIMER
+THE FONT SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND,
+EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO ANY WARRANTIES OF
+MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT
+OF COPYRIGHT, PATENT, TRADEMARK, OR OTHER RIGHT. IN NO EVENT SHALL THE
+COPYRIGHT HOLDER BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY,
+INCLUDING ANY GENERAL, SPECIAL, INDIRECT, INCIDENTAL, OR CONSEQUENTIAL
+DAMAGES, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING
+FROM, OUT OF THE USE OR INABILITY TO USE THE FONT SOFTWARE OR FROM
+OTHER DEALINGS IN THE FONT SOFTWARE.
+]]></metadata>
+  <style>
+    @font-face {
+      font-family: 'Lab Jost';
+      src: url('data:font/woff;base64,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') format('woff');
+      font-style: italic;
+      font-weight: 400;
+    }
+  </style>
+  <!-- CHOLAB: keep the letterforms independent of the browser's fonts. -->
+  <g fill="#090a0c">
+    <path d="M266 10h22v56h65V10h22v63H266zM266 89h109v64h-22V97h-65v56h-22z"/>
+    <g fill="none" stroke="#090a0c">
+      <circle cx="481" cy="82" r="73" stroke-width="14"/>
+      <circle cx="481" cy="82" r="47" stroke-width="8"/>
+    </g>
+    <path d="M584 10h22v121h65v22h-87zM687 153 754 10h5l66 143h-25l-44-97-44 97z"/>
+    <path fill-rule="evenodd" d="M850 10h61c42 0 54 50 22 71 37 18 24 72-19 72h-64z
+      M872 32v38h38c26 0 26-38 0-38zM872 92v39h41c27 0 27-39 0-39z"/>
+  </g>
+  <!-- Laser axis and focal spot. -->
+  <path d="M383 81h98" stroke="#fff" stroke-width="16"/>
+  <path d="M6 81h475" stroke="#ed101c" stroke-linecap="round" stroke-width="8"/>
+  <circle cx="481" cy="81" r="10" fill="#ed101c"/>
+  <path d="M223 37a62 62 0 1 0 0 88" fill="none" stroke="#090a0c" stroke-width="23"/>
+  <!-- Space the traces far enough apart to read at navigation size. -->
+  <g fill="none" stroke="#24282d" stroke-width="4.5" stroke-linejoin="round">
+    <path d="M967 54h39l35-33h34 M959 68h64l33-32h54 M956 81h82l27-26h67
+             M961 94h85l16-13h37 M966 107h63l15 13h28l18-15h47
+             M963 120h43l33 27h63"/>
+    <circle cx="1075" cy="21" r="6"/>
+    <circle cx="1110" cy="36" r="6"/>
+    <circle cx="1132" cy="55" r="6"/>
+    <circle cx="1099" cy="81" r="6"/>
+    <circle cx="1137" cy="105" r="6"/>
+    <circle cx="1102" cy="147" r="6"/>
+  </g>
+  <text x="577.5" y="220" text-anchor="middle" textLength="1124" lengthAdjust="spacingAndGlyphs"
+        fill="#090a0c" stroke="#090a0c" stroke-width=".7" font-family="'Lab Jost', 'Century Gothic', Arial, sans-serif" font-style="italic"
+        font-size="50">Creative Nanobiophotonics &amp; Computing Laboratory</text>
+</svg>
