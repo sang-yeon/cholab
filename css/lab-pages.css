@@ -72,13 +72,9 @@
 .lab-directory button:focus-visible, .update-images a:focus-visible { outline: 2px solid #186da4; outline-offset: 3px; }
 
 /* News archive */
-.lab-news { max-width: 1100px; }
-.lab-news h2 { padding-bottom: 9px; margin-top: 24px; }
 .lab-news { margin-top: 0; }
-.news-years { display: flex; gap: 23px; flex-wrap: wrap; }
-.news-years a { padding: 6px 0; font-size: 15px; font-weight: 600; }
-.lab-news h2 { scroll-margin-top: 98px; font-size: 23px; padding-bottom: 5px; }
-.lab-news h2:first-of-type { margin-top: 14px; }
+.lab-news h2 { font-size: 23px; padding-bottom: 5px; margin-top: 24px; }
+.lab-news h2:first-of-type { margin-top: 0; }
 .update-row { display: grid; grid-template-columns: 85px minmax(0,1fr); gap: 18px; padding: 18px 0; }
 .update-row time { color: #40637a; font-weight: 600; font-size: 16px; }
 .update-body { display: flex; align-items: center; gap: 24px; }
