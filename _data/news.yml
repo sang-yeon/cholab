@@ -1,10 +1,16 @@
+- date: "12.23.2026"
+  headline: 'Congratulations to <strong>Dr. Xiao Cheng</strong> on receiving a highly competitive <a href="https://professional.heart.org/en/research-programs/aha-funding-opportunities/postdoctoral-fellowship" target="_blank" rel="noopener noreferrer">American Heart Association (AHA) Postdoctoral Fellowship</a>!'
+  image: "images/sponsors/aha-funded-research.png"
+  alt: "American Heart Association Funded Research"
+  link: "/team/"
+
 - date: "11.16.2026"
-  headline: 'Our first paper since joining Rice has been published in <i>Optica</i>! We have broken our own record for the world’s smallest laser, shrinking it from ~190 nm to just 115 nm. The work is featured in <a href="https://news.rice.edu/news/2026/rice-researchers-help-develop-lasers-near-physical-limits-miniaturization-opening-new" target="_blank" rel="noopener noreferrer">Rice News</a>, with a <a href="https://www.youtube.com/watch?v=bN9i9CRax1Q" target="_blank" rel="noopener noreferrer">video interview</a>.'
+  headline: 'In our first paper since joining Rice, we report a 115 nm laser in <i>Optica</i>, breaking our previous record of about 190 nm. Read the story in <a href="https://news.rice.edu/news/2026/rice-researchers-help-develop-lasers-near-physical-limits-miniaturization-opening-new" target="_blank" rel="noopener noreferrer">Rice News</a> or watch the <a href="https://www.youtube.com/watch?v=bN9i9CRax1Q" target="_blank" rel="noopener noreferrer">video interview</a>.'
   link: "https://news.rice.edu/news/2026/rice-researchers-help-develop-lasers-near-physical-limits-miniaturization-opening-new"
   youtube_id: "bN9i9CRax1Q"
 
 - date: "10.01.2026"
-  headline: 'Professor Cho has been invited to give an invited talk at <a href="https://www.pqeconference.com/" target="_blank" rel="noopener noreferrer">PQE 2027 (Physics of Quantum Electronics)</a>.'
+  headline: 'Professor Cho has been invited to speak at <a href="https://www.pqeconference.com/" target="_blank" rel="noopener noreferrer">PQE 2027 (Physics of Quantum Electronics)</a>.'
   link: "/news/"
 
 - date: "10.01.2026"
@@ -22,7 +28,7 @@
 - date: "06.26.2026"
   headline: 'Professor Cho will serve as a symposium organizer for the 2027 MRS symposium, “Plasmonics, Nanophotonics, and Metasurfaces—From Design to Applications.”'
   link: "/news/"
-  
+
 - date: "05.23.2026"
   headline: 'Professor Cho was awarded the <a href="https://www.cprit.texas.gov/news-events/articles/cprit-awards-more-than-103-million-in-cancer-grants-expands-rural-clinical-trials/#:~:text=Rice%20University,Texas%20M.D.%20Anderson%20Cancer%20Center" target="_blank" rel="noopener noreferrer">Cancer Prevention and Research Institute of Texas (CPRIT) Rising Star Award</a>!'
   link: "/news/"
@@ -56,15 +62,15 @@
   alt: "ACS Photonics journal cover featuring Professor Cho's paper"
   link: "/news/"
 
+- date: "04.22.2026"
+  headline: 'Daniel received a Harvard undergraduate research award. Congratulations, Daniel!'
+  link: "/news/"
+
 - date: "04.02.2026"
   headline: 'Professor Cho was invited to give a talk at <a href="https://conference.kobra.kr/html/?pmode=speakers" target="_blank" rel="noopener noreferrer">the Korea Bio Research Association (KOBRA) Conference</a> (05.28.26) in Suwon, Korea.'
   image: "images/newspic/KOBRA.png"
   width: "300px"
   alt: "Korea Bio Research Association Conference announcement for Professor Cho's invited talk"
-  link: "/news/"
-
-- date: "04.22.2026"
-  headline: 'Daniel received a Harvard undergraduate research award. Congratulations, Daniel!'
   link: "/news/"
 
 - date: "02.01.2026"

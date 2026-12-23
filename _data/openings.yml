@@ -5,34 +5,31 @@ hero_image:
   alt: "Illustration of the nine Cho Lab members gathered around an optical table and a glowing cell model."
 
 intro:
-  - "The Cho Lab has a clear mission: your happiness and success as a scientist and engineer are our team's priority. We are committed to creating a supportive and collaborative environment where you can thrive, both personally and professionally."
-  - "We are actively recruiting highly motivated and passionate postdoctoral fellows and graduate students in the following research areas, with a particular emphasis on biology and bioengineering."
+  - "We welcome postdoctoral fellows and graduate students, especially those with backgrounds in biology and bioengineering. We support each other’s growth through close mentorship and collaboration."
 
 positions:
-  - title: "Area 1. Biology / Bioengineering"
-    text: "Candidates with expertise in cell and molecular biology, cancer biology, immunology, immunotherapy, stem cell biology, organoids, tissue engineering, neuroscience, or single-cell analysis are strongly encouraged to apply. We are particularly interested in researchers who are passionate about addressing fundamental biological questions using emerging technologies. Prior experience in optics or engineering is not required."
+  - title: "Biology & bioengineering"
+    text: "Cell and molecular biology, cancer, immunology, immunotherapy, stem cells, organoids, tissue engineering, neuroscience, and single-cell analysis. No prior experience in optics or engineering is required."
 
-  - title: "Area 2. Optical Microscopy / Imaging / Artificial Intelligence (AI)"
-    text: "Candidates with expertise in advanced optical microscopy, optical instrumentation, imaging system development, computational imaging, artificial intelligence, or machine learning are encouraged to apply."
+  - title: "Microscopy, imaging & AI"
+    text: "Optical microscopy, instrumentation, imaging systems, computational imaging, artificial intelligence, and machine learning."
 
-  - title: "Area 3. Nanophotonics / Semiconductors / Photonic Hardware"
-    text: "Candidates with expertise in nanophotonics, semiconductor physics, device fabrication, materials chemistry and engineering, electromagnetic simulations, or quantum photonics are encouraged to apply."
+  - title: "Nanophotonics & semiconductor devices"
+    text: "Photonic hardware, semiconductor physics, fabrication, materials chemistry and engineering, electromagnetic simulations, and quantum photonics."
 
 application:
-  heading: "How to Apply"
-  text: "Interested candidates are invited to email Prof. Cho with the following materials:"
+  heading: "How to apply"
   materials:
-    - "Curriculum vitae (CV)"
-    - "A cover letter describing your previous research, future research interests, and career goals"
-    - "Contact information for three references"
-  closing: "We welcome applicants from diverse scientific and engineering backgrounds and look forward to hearing from you!"
+    - "Your CV"
+    - "A cover letter outlining your past research, future interests, and career goals"
+    - "Contact details for three references"
 
 contact:
   name: "Sangyeon (Fred) Cho"
   title: "Assistant Professor"
   department: "Department of Bioengineering"
   institution: "Rice University"
-  email: "scho1105 at rice.edu"
+  email: "scho1105@rice.edu"
   office: "#615 BioScience Research Collaborative (BRC)"
   location: "Rice University, Houston, TX"
 
