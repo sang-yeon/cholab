@@ -23,6 +23,7 @@
 - year: "2026"
   section_heading: "Before Joining Rice University"
   title: "Air-Stable Room-Temperature Quasi-2D Tin Iodide Perovskite Microlasers"
+  banner_summary: "Our lead-free microlasers kept lasing in air at room temperature for over 100 million pump pulses."
   thumbnail: "images/publications/cho-acsphotonics-2026.jpg"
   thumbnail_alt: "Electron micrograph of a tin iodide microplate and optical image of a lasing microlaser"
   authors: "<strong>S. Cho</strong><sup>*</sup>, W. Shao<sup>*</sup>, J. Kim, L. Dou<sup>+</sup>, S. H. Yun<sup>+</sup>."

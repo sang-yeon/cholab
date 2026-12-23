@@ -1,8 +1,4 @@
 {% assign root = site.url | append: site.baseurl %}
-{% assign latest = site.data.news | first %}
-{% assign paper = site.data.publications | first %}
-{% assign news_image = latest.image | default: latest.images.first.path | default: "images/main/rice1.jpeg" %}
-{% assign figure = paper.thumbnail | default: paper.image | default: paper.images.first.path %}
 <section class="highlights" aria-label="Cho Lab highlights" aria-roledescription="carousel">
   <div class="highlight-stage">
     {% for i in (1..4) %}
@@ -11,23 +7,31 @@
         <figcaption>Photo by Sangyeon Cho</figcaption>
       </figure>
     {% endfor %}
-    <article data-slide="News" class="feature-slide">
-      <div>
-        <span class="feature-kicker">Latest news · {{ latest.date }}</span>
-        <p>{{ latest.headline }}</p>
-        <a href="{{ root }}/news/?v=20261223k">All news →</a>
-      </div>
-      <img src="{{ root }}/{{ news_image }}" alt="{{ latest.alt | default: latest.images.first.alt | escape }}">
-    </article>
-    <article data-slide="Publications" class="feature-slide">
-      <div>
-        <span class="feature-kicker">{{ paper.journal_name }} · {{ paper.year }}</span>
-        <h2><a href="{{ paper.link | escape }}" target="_blank" rel="noopener noreferrer">{{ paper.title }}</a></h2>
-        {% if paper.banner_summary %}<p class="paper-summary">{{ paper.banner_summary | escape }}</p>{% endif %}
-        <a href="{{ root }}/publications/?v=20261223k">All publications →</a>
-      </div>
-      {% if figure %}<img src="{{ root }}/{{ figure }}" alt="{{ paper.thumbnail_alt | default: paper.title | escape }}">{% endif %}
-    </article>
+    <template class="story-candidates">
+      {% for item in site.data.news %}
+      {% assign news_image = item.image | default: item.images.first.path | default: "images/main/rice1.jpeg" %}
+      <article data-slide="News" data-date="{{ item.date | escape }}" class="feature-slide">
+        <div>
+          <span class="feature-kicker">News · {{ item.date }}</span>
+          <p>{{ item.headline }}</p>
+          <a href="{{ root }}/news/?v=20261223k">All news →</a>
+        </div>
+        <img src="{{ root }}/{{ news_image }}" alt="{{ item.alt | default: item.images.first.alt | escape }}">
+      </article>
+      {% endfor %}
+      {% for paper in site.data.publications %}
+      {% assign figure = paper.thumbnail | default: paper.image | default: paper.images.first.path %}
+      <article data-slide="Publications" data-year="{{ paper.year | escape }}" class="feature-slide">
+        <div>
+          <span class="feature-kicker">{{ paper.journal_name }} · {{ paper.year }}</span>
+          <h2><a href="{{ paper.link | escape }}" target="_blank" rel="noopener noreferrer">{{ paper.title }}</a></h2>
+          {% if paper.banner_summary %}<p class="paper-summary">{{ paper.banner_summary | escape }}</p>{% endif %}
+          <a href="{{ root }}/publications/?v=20261223k">All publications →</a>
+        </div>
+        {% if figure %}<img src="{{ root }}/{{ figure }}" alt="{{ paper.thumbnail_alt | default: paper.title | escape }}">{% endif %}
+      </article>
+      {% endfor %}
+    </template>
   </div>
   <div class="highlight-controls">
     <div class="slide-names">
@@ -41,4 +45,4 @@
     </div>
   </div>
 </section>
-<script defer src="{{ root }}/js/highlights.js?v=1"></script>
+<script defer src="{{ root }}/js/highlights.js?v=2"></script>
