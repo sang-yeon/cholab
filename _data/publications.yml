@@ -220,6 +220,7 @@
 - year: "2017"
   title: "Toward Biomaterial-Based Implantable Photonic Devices"
   thumbnail: "images/publications/humar-nanophotonics-2017.jpg"
+  list_size: compact
   thumbnail_alt: "Fluorescently stained live cells in a curved optical waveguide"
   authors: "M. Humar, S. Kwok, M. Choi, A. Yetisen, <strong>S. Cho</strong>, S. H. Yun."
   journal_name: "Nanophotonics"

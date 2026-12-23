@@ -70,6 +70,7 @@
   left: calc(-100% * var(--x) / var(--w));
   top: calc(-100% * var(--y) / var(--h));
 }
+.pub-figure-compact > img { width: 75%; height: calc(var(--figure-height) * .75); }
 .pub-figure-compact .pub-panel { max-width: 72%; }
 .pub-figure-cover img { height: calc(var(--figure-height) * 1.28); }
 .pub-info { grid-column: 2; overflow-wrap: anywhere; }
