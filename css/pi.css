@@ -1,0 +1,95 @@
+.faculty {
+  --ink: #18364d;
+  --muted: #536879;
+  max-width: 1120px;
+  margin: 6px auto 40px;
+  color: #283846;
+  font-size: 16px;
+  line-height: 1.36;
+}
+.faculty h1, .faculty h2, .faculty h3, .faculty p, .faculty ul, .faculty figure { margin: 0; }
+.faculty ul { list-style: none; padding: 0; }
+.faculty h1, .faculty h2, .faculty h3 { color: var(--ink); line-height: 1.2; font-weight: 600; }
+.faculty h1 { font-size: 29px; margin-bottom: 7px; }
+.faculty h2 { font-size: 22px; margin-bottom: 15px; }
+.faculty h3 { font-size: 18px; margin-bottom: 3px; }
+.faculty img { display: block; margin: 0; }
+.faculty-intro {
+  display: grid;
+  grid-template-columns: 164px minmax(0,1fr) minmax(285px,34%);
+  gap: 23px;
+  align-items: center;
+}
+.faculty-photo { width: 100%; aspect-ratio: 1; object-fit: cover; object-position: center 30%; border-radius: 8px; }
+.faculty .faculty-title { font-size: 17px; font-weight: 600; margin-bottom: 3px; }
+.faculty address { margin: 10px 0 0; color: var(--muted); font-size: 15px; line-height: 1.42; }
+.faculty .affiliations li + li { margin-top: 10px; }
+.faculty .affiliations a { font-weight: 600; }
+.faculty .affiliations span, .faculty .role-note, .faculty .period, .faculty .attribution {
+  display: block;
+  color: var(--muted);
+  font-size: 14px;
+}
+.faculty-history {
+  display: grid;
+  grid-template-columns: minmax(0,1fr) minmax(0,1fr);
+  gap: 28px clamp(26px,4vw,64px);
+  margin-top: 30px;
+}
+.faculty .institution { display: grid; grid-template-columns: 48px minmax(0,1fr); gap: 14px; }
+.faculty .institution + .institution { margin-top: 18px; }
+.faculty .institution-logo { width: 48px; height: 48px; border-radius: 50%; }
+.faculty .unit { color: var(--muted); font-size: 15px; }
+.faculty .roles { margin-top: 4px; }
+.faculty .position, .faculty .degree-meta { display: flex; align-items: baseline; flex-wrap: wrap; gap: 2px 14px; }
+.faculty .position { justify-content: space-between; }
+.faculty .period { white-space: nowrap; font-variant-numeric: tabular-nums; }
+.faculty .timeline { margin-top: 8px; }
+.faculty .timeline li { position: relative; padding-left: 18px; }
+.faculty .timeline li:not(:last-child) { padding-bottom: 9px; }
+.faculty .timeline li::before {
+  position: absolute; content: ""; width: 7px; height: 7px; border-radius: 50%;
+  left: 0; top: 7px; background: #88a1b3;
+}
+.faculty .timeline li:not(:last-child)::after {
+  position: absolute; content: ""; width: 1px; left: 3px;
+  top: 16px; bottom: -5px; background: #c4d4df;
+}
+.faculty .degree-meta { margin-top: 4px; }
+.faculty details { font-size: 15px; }
+.faculty summary { cursor: pointer; display: list-item; color: #004969; font-weight: 500; }
+.faculty details p { margin: 6px 0 0; }
+.faculty-awards li { display: grid; grid-template-columns: 42px 1fr; gap: 8px; align-items: baseline; }
+.faculty-awards li + li { margin-top: 6px; }
+.faculty .running-story { display: grid; grid-template-columns: 39% 1fr; gap: 16px; }
+.faculty .running-story img { width: 100%; height: auto; border-radius: 6px; }
+.faculty .running-story figcaption { margin: 6px 0 0; text-align: left; font-size: 13px !important; }
+.faculty .attribution { margin: 5px 0 12px; }
+@media (max-width: 1000px) {
+  .faculty-intro { grid-template-columns: 146px 1fr; gap: 16px 20px; }
+  .faculty .affiliations { grid-column: 1 / -1; display: grid; grid-template-columns: repeat(3,1fr); gap: 16px; }
+  .faculty .affiliations li + li { margin: 0; }
+  .faculty .position { flex-direction: column; }
+}
+@media (max-width: 830px) {
+  .faculty-history { grid-template-columns: minmax(0,1fr); }
+  .faculty .position { flex-direction: row; }
+}
+@media (max-width: 620px) {
+  .faculty { margin-top: 0; font-size: 15px; }
+  .faculty-intro { grid-template-columns: 82px minmax(0,1fr); gap: 10px 14px; }
+  .faculty-bio { display: contents; }
+  .faculty h1 { font-size: 22px; margin: 0; }
+  .faculty .faculty-title, .faculty-bio > p, .faculty address { grid-column: 1 / -1; margin: 0; }
+  .faculty .faculty-title { font-size: 16px; margin-bottom: -7px; }
+  .faculty .affiliations { display: flex; flex-wrap: wrap; gap: 4px 14px; font-size: 14px; }
+  .faculty .affiliations span { display: inline; }
+  .faculty .affiliations span::before { content: " · "; }
+  .faculty-history { margin-top: 22px; gap: 23px; }
+  .faculty h2 { font-size: 20px; margin-bottom: 12px; }
+  .faculty h3 { font-size: 17px; }
+  .faculty .institution { grid-template-columns: 40px minmax(0,1fr); gap: 11px; }
+  .faculty .institution-logo { width: 40px; height: 40px; }
+  .faculty .institution + .institution { margin-top: 15px; }
+  .faculty .position { flex-direction: column; gap: 1px; }
+}

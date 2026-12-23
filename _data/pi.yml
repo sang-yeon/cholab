@@ -20,31 +20,51 @@ affiliations:
     
 institution: "Rice University"
 email: "scho1105 at rice.edu"
-office: "#615 BioScience Research Collaborative (BRC), Rice University, Houston, TX"
+office: "BioScience Research Collaborative (BRC) 615, Houston, TX"
 
 photo: "images/pi/headshot_cho.jpg"
-photo_width: "260px"
 
-previous_positions:
-  - year: "2026–Current"
-    text: "Assistant Professor, Department of Bioengineering, Rice University"
+appointments:
+  - institution: "Rice University"
+    logo: rice
+    unit: "Department of Bioengineering"
+    roles:
+      - title: "Assistant Professor"
+        period: "Jul 2026 – Present"
+  - institution: "Harvard Medical School"
+    logo: hms
+    roles:
+      - title: "Assistant Professor"
+        period: "Jun 2025 – Jun 2026"
+  - institution: "Massachusetts General Hospital"
+    logo: mgh
+    unit: "Wellman Center for Photomedicine"
+    roles:
+      - title: "Assistant Professor"
+        period: "Jun 2025 – Jun 2026"
+      - title: "Instructor"
+        period: "Nov 2023 – Jun 2025"
+      - title: "Postdoctoral Fellow"
+        period: "Jun 2019 – Nov 2023"
+        note: "Mentor: Prof. Seok-Hyun (Andy) Yun"
 
-  - year: "2025–2026"
-    text: "Assistant Professor, Wellman Center for Photomedicine, Massachusetts General Hospital and Harvard Medical School"
-
-  - year: "2023–2025"
-    text: "Instructor, Wellman Center for Photomedicine, Massachusetts General Hospital and Harvard Medical School"
-
-  - year: "2019–2023"
-    text: "Postdoctoral Fellow, Wellman Center for Photomedicine, Massachusetts General Hospital and Harvard Medical School, with Prof. Seok-Hyun (Andy) Yun"
-
-  - year: "2014–2019"
-    text: "Ph.D. in Medical Engineering and Medical Physics (MEMP), Harvard-MIT Health Sciences and Technology (HST), with Prof. Seok-Hyun (Andy) Yun"
-    note: "Thesis Committee: Moungi Bawendi (MIT Chemistry, Nobel Laureate 2023), Marin Soljačić (MIT Physics), Hakho Lee (MGH Systems Biology)."
-
-  - year: "2008–2014"
-    text: "B.S. in Chemistry, Korea Advanced Institute of Science and Technology (KAIST), with Profs. Yongkeun (Paul) Park and Hyotcherl Ihee"
-    note: "Included a 23-month pause for mandatory military service as a firefighter."
+education:
+  - institution: "Harvard–MIT Health Sciences and Technology (HST)"
+    logo: hst
+    degree: "Ph.D. in Medical Engineering and Medical Physics (MEMP)"
+    period: "2014–2019"
+    details_label: "Advisor and thesis committee"
+    details:
+      - "Advisor: Prof. Seok-Hyun (Andy) Yun"
+      - "Thesis committee: Moungi Bawendi (MIT Chemistry, 2023 Nobel laureate), Marin Soljačić (MIT Physics), and Hakho Lee (MGH Systems Biology)."
+  - institution: "KAIST"
+    logo: kaist
+    degree: "B.S. in Chemistry"
+    period: "2008–2014"
+    details_label: "Advisors and service"
+    details:
+      - "Advisors: Profs. Yongkeun (Paul) Park and Hyotcherl Ihee, Korea Advanced Institute of Science and Technology."
+      - "Studies included a 23-month break for mandatory military service as a firefighter."
 
 awards:
   - year: "2026"
@@ -67,7 +87,6 @@ awards:
 
 marathon:
   photo: "images/pi/marathon.jpeg"
-  photo_width: "520px"
   quote: "Pain is inevitable. Suffering is optional."
   quote_author: "Haruki Murakami"
   quote_book: "What I Talk About When I Talk About Running"

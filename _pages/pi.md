@@ -1,140 +1,104 @@
 ---
-title: "PI"
+title: "Sangyeon (Fred) Cho | Cho Lab"
 layout: textlay
-excerpt: "Principal Investigator"
+excerpt: "Sangyeon Cho, Assistant Professor of Bioengineering at Rice University."
 sitemap: false
 permalink: /pi/
 ---
 
-<div style="display: flex; gap: 28px; align-items: flex-start; flex-wrap: wrap; margin-top: 20px; margin-bottom: 44px;">
+{% assign root = site.url | append: site.baseurl %}
+{% assign pi = site.data.pi %}
+<link rel="stylesheet" href="{{ root }}/css/pi.css?v=1">
+<main class="faculty" markdown="0">
+  <header class="faculty-intro">
+    <img class="faculty-photo" src="{{ root }}/{{ pi.photo }}" alt="{{ pi.name | escape }}">
+    <div class="faculty-bio">
+      <h1>{{ pi.name }}</h1>
+      <p class="faculty-title">{{ pi.title }}</p>
+      <p><a href="{{ pi.department_url }}">{{ pi.department }}</a>, {{ pi.institution }}</p>
+      <address>
+        <a href="mailto:{{ pi.email | replace: ' at ', '@' }}">{{ pi.email | replace: ' at ', '@' }}</a><br>
+        {{ pi.office }}
+      </address>
+      {% for item in pi.links %}
+        <a href="{% unless item.url contains 'http' %}{{ root }}{% endunless %}{{ item.url }}">{{ item.label }}</a>
+      {% endfor %}
+    </div>
+    <ul class="affiliations" aria-label="Rice affiliations">
+      {% for member in pi.affiliations %}
+      <li>
+        <a href="{{ member.url }}">{{ member.institute }}</a>
+        <span>{{ member.role }}{% if member.focus %} · {{ member.focus | escape }}{% endif %}</span>
+      </li>
+      {% endfor %}
+    </ul>
+  </header>
 
-{% if site.data.pi.photo %}
-<div style="flex: 0 0 auto; max-width: 100%;">
-<img src="{{ site.url }}{{ site.baseurl }}/{{ site.data.pi.photo }}"
-     alt="{{ site.data.pi.name | escape }}"
-     style="max-width: 100%; width: {{ site.data.pi.photo_width | default: '260px' }}; height: auto; border-radius: 6px; display: block; margin: 0 !important; padding: 0 !important;">
-</div>
-{% endif %}
+  <div class="faculty-history">
+    <section>
+      <h2>Appointments</h2>
+      {% for job in pi.appointments %}
+      <article class="institution">
+        <img class="institution-logo" src="{{ root }}/images/pi/{{ job.logo }}.png" width="48" height="48" alt="">
+        <div>
+          <h3>{{ job.institution }}</h3>
+          {% if job.unit %}<p class="unit">{{ job.unit }}</p>{% endif %}
+          <ul class="roles{% if job.roles.size > 1 %} timeline{% endif %}">
+            {% for role in job.roles %}
+            <li>
+              <div class="position"><span>{{ role.title }}</span><span class="period">{{ role.period }}</span></div>
+              {% if role.note %}<p class="role-note">{{ role.note }}</p>{% endif %}
+            </li>
+            {% endfor %}
+          </ul>
+        </div>
+      </article>
+      {% endfor %}
+    </section>
 
-<div style="flex: 1; min-width: min(280px, 100%); padding-top: 0;">
+    <section>
+      <h2>Education</h2>
+      {% for school in pi.education %}
+      <article class="institution">
+        <img class="institution-logo" src="{{ root }}/images/pi/{{ school.logo }}.png" width="48" height="48" alt="">
+        <div>
+          <h3>{{ school.institution }}</h3>
+          <p class="degree">{{ school.degree }}</p>
+          <div class="degree-meta">
+            <span class="period">{{ school.period }}</span>
+            <details>
+              <summary>{{ school.details_label }}</summary>
+              {% for note in school.details %}<p>{{ note }}</p>{% endfor %}
+            </details>
+          </div>
+        </div>
+      </article>
+      {% endfor %}
+    </section>
 
-<h1 style="font-size: 28px; font-weight: 500; margin-top: 0; margin-bottom: 16px; line-height: 1.2;">
-{{ site.data.pi.name }}
-</h1>
-
-<p style="margin-top: 0; margin-bottom: 16px; line-height: 1.55;">
-<strong>{{ site.data.pi.title }}</strong><br>
-
-<a href="{{ site.data.pi.department_url | default: 'https://bioengineering.rice.edu/' }}"
-   target="_blank"
-   rel="noopener noreferrer">{{ site.data.pi.department }}</a><br>
-
-{% if site.data.pi.affiliations %}
-{% for affiliation in site.data.pi.affiliations %}
-{{ affiliation.role }},
-<a href="{{ affiliation.url }}"
-   target="_blank"
-   rel="noopener noreferrer">{{ affiliation.institute }}</a>
-{% if affiliation.focus %}({{ affiliation.focus }}){% endif %}<br>
-{% endfor %}
-{% endif %}
-
-{{ site.data.pi.institution }}
-</p>
-
-<p style="margin-top: 0; margin-bottom: 0; line-height: 1.45;">
-Email: {{ site.data.pi.email }}<br>
-Office: {{ site.data.pi.office }}
-</p>
-
-{% if site.data.pi.links %}
-<p>
-{% for item in site.data.pi.links %}
-<a href="{% if item.url contains 'http' %}{{ item.url }}{% else %}{{ site.url }}{{ site.baseurl }}{{ item.url }}{% endif %}"
-   target="_blank"
-   rel="noopener noreferrer">{{ item.label }}</a>{% unless forloop.last %} | {% endunless %}
-{% endfor %}
-</p>
-{% endif %}
-
-</div>
-</div>
-
-<hr style="margin: 34px 0 28px 0; border: 0; border-top: 1px solid #e5e5e5;">
-
-<h2 style="font-size: 28px; font-weight: 500; margin-top: 0; margin-bottom: 18px;">Employment and Education</h2>
-
-<table role="presentation" style="width: 100%; border-collapse: collapse; margin-bottom: 0;">
-<tbody>
-{% for item in site.data.pi.previous_positions %}
-<tr>
-<td style="width: 115px; vertical-align: top; font-weight: 700; padding: 0 16px 9px 0; border: none;">
-{{ item.year }}
-</td>
-<td style="vertical-align: top; padding: 0 0 9px 0; border: none; line-height: 1.25;">
-{{ item.text }}
-{% if item.note %}
-<br>
-<span style="font-size: 0.96em;">{{ item.note }}</span>
-{% endif %}
-</td>
-</tr>
-{% endfor %}
-</tbody>
-</table>
-
-<hr style="margin: 34px 0 28px 0; border: 0; border-top: 1px solid #e5e5e5;">
-
-<h2 style="font-size: 28px; font-weight: 500; margin-top: 0; margin-bottom: 18px;">Selected Awards and Honors</h2>
-
-<table role="presentation" style="width: 100%; border-collapse: collapse; margin-bottom: 0;">
-<tbody>
-{% for award in site.data.pi.awards %}
-<tr>
-<td style="width: 48px; vertical-align: top; font-weight: 700; padding: 0 16px 9px 0; border: none;">
-{{ award.year }}
-</td>
-<td style="vertical-align: top; padding: 0 0 9px 0; border: none; line-height: 1.25;">
-{{ award.text }}
-</td>
-</tr>
-{% endfor %}
-</tbody>
-</table>
-
-{% if site.data.pi.marathon %}
-<hr style="margin: 34px 0 28px 0; border: 0; border-top: 1px solid #e5e5e5;">
-
-<h2 style="font-size: 28px; font-weight: 500; margin-top: 0; margin-bottom: 18px;">Marathon</h2>
-
-<div style="line-height: 1.35; max-width: 980px;">
-
-{% if site.data.pi.marathon.quote %}
-<p style="margin-top: 0; margin-bottom: 14px; font-style: italic;">
-“{{ site.data.pi.marathon.quote }}” — {{ site.data.pi.marathon.quote_author }}, <em>{{ site.data.pi.marathon.quote_book }}</em>
-</p>
-{% endif %}
-
-{% for paragraph in site.data.pi.marathon.text %}
-<p style="margin-top: 0; margin-bottom: 10px;">
-{{ paragraph }}
-</p>
-{% endfor %}
-
-{% if site.data.pi.marathon.photo %}
-<div style="margin-top: 20px;">
-<img src="{{ site.url }}{{ site.baseurl }}/{{ site.data.pi.marathon.photo }}"
-     alt="Professor Cho running during a marathon"
-     style="width: {{ site.data.pi.marathon.photo_width | default: '520px' }}; max-width: 100%; height: auto; border-radius: 6px; display: block; margin: 0 !important; padding: 0 !important;">
-
-{% if site.data.pi.marathon.caption %}
-<div style="font-size: 13px; color: #333333; line-height: 1.35; margin-top: 8px;">
-{{ site.data.pi.marathon.caption }}
-</div>
-{% endif %}
-</div>
-{% endif %}
-
-</div>
-{% endif %}
-
+    <section class="faculty-awards">
+      <h2>Selected Awards and Honors</h2>
+      <ul>{% for award in pi.awards %}
+        <li><span class="period">{{ award.year }}</span><span>{{ award.text }}</span></li>
+      {% endfor %}</ul>
+    </section>
+    {% if pi.marathon %}
+    <section class="running">
+      <h2>Marathon</h2>
+      <div class="running-story">
+        <figure>
+          <a href="{{ root }}/{{ pi.marathon.photo }}"><img src="{{ root }}/{{ pi.marathon.photo }}" alt="Professor Cho running the Honolulu Marathon" loading="lazy"></a>
+          <figcaption>{{ pi.marathon.caption }}</figcaption>
+        </figure>
+        <div>
+          <p>“{{ pi.marathon.quote }}”</p>
+          <p class="attribution">{{ pi.marathon.quote_author }}, <em>{{ pi.marathon.quote_book }}</em></p>
+          <details><summary>More about running</summary>
+            {% for paragraph in pi.marathon.text %}<p>{{ paragraph }}</p>{% endfor %}
+          </details>
+        </div>
+      </div>
+    </section>
+    {% endif %}
+  </div>
+</main>
