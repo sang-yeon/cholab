@@ -11,14 +11,12 @@ permalink: /publications/
 {% assign years = papers | map: "year" | uniq %}
 
 <div class="pub-list" markdown="0">
-  <link rel="stylesheet" href="{{ root }}/css/publications.css">
-  <div class="pub-header">
-    <h1>Publications</h1>
-    <a href="https://scholar.google.com/citations?hl=en&amp;user=8RNAdMYAAAAJ" target="_blank" rel="noopener noreferrer">Google Scholar Citations ↗</a>
-  </div>
-  <nav class="pub-index" aria-label="Jump to publication year">
+  <link rel="stylesheet" href="{{ root }}/css/publications.css?v=2">
+  <h1 class="sr-only">Publications</h1>
+  <nav class="pub-index" aria-label="Publication years and links">
     {% for year in years %}<a href="#year-{{ year }}">{{ year }}</a>{% endfor %}
     <a href="#patents">Patents</a>
+    <a class="pub-scholar" href="https://scholar.google.com/citations?hl=en&amp;user=8RNAdMYAAAAJ" target="_blank" rel="noopener noreferrer">Google Scholar ↗</a>
   </nav>
   <div class="pub-key"><span><sup>+</sup> Corresponding author</span> <span><sup>*</sup> Co-first author</span></div>
 
@@ -31,10 +29,10 @@ permalink: /publications/
 
     {% assign thumb = pub.thumbnail | default: pub.image | default: pub.images.first.path %}
     {% assign alt = pub.thumbnail_alt | default: pub.image_alt | default: pub.images.first.alt | default: pub.title %}
-    <article class="pub-entry" id="paper-{{ forloop.rindex }}">
+    <article class="pub-entry{% if pub.youtube_id %} pub-with-video{% endif %}" id="paper-{{ forloop.rindex }}">
       {% if thumb %}
-        <a class="pub-figure" href="{{ root }}/{{ thumb }}" target="_blank" rel="noopener noreferrer" aria-label="Enlarge figure for {{ pub.title | strip_html | escape }}">
-          <img src="{{ root }}/{{ thumb }}" alt="{{ alt | strip_html | escape }}" {% if forloop.index > 3 %}loading="lazy"{% endif %} decoding="async">
+        <a class="pub-figure" href="{{ root }}/{{ thumb }}?v=2" target="_blank" rel="noopener noreferrer" aria-label="Enlarge figure for {{ pub.title | strip_html | escape }}">
+          <img src="{{ root }}/{{ thumb }}?v=2" alt="{{ alt | strip_html | escape }}" {% if forloop.index > 3 %}loading="lazy"{% endif %} decoding="async">
           {% if pub.schematic %}<span>Schematic</span>{% endif %}
         </a>
       {% endif %}
@@ -49,12 +47,7 @@ permalink: /publications/
         {% if pub.note %}<div class="pub-note">{{ pub.note }}</div>{% endif %}
         <div class="pub-links">
           {% if pub.pdf %}<a href="{{ root }}/{{ pub.pdf }}" target="_blank" rel="noopener noreferrer">PDF</a>{% endif %}
-          {% assign interview_url = nil %}
           {% for extra in pub.extra_links %}
-            {% if extra.video_link and pub.youtube_id %}
-              {% assign interview_url = extra.url %}
-              {% continue %}
-            {% endif %}
             <a href="{{ extra.url | escape }}" target="_blank" rel="noopener noreferrer" title="{{ extra.label | escape }}">{{ extra.short_label | default: extra.label | escape }}</a>
           {% endfor %}
           {% if pub.image and pub.image != thumb %}
@@ -64,14 +57,12 @@ permalink: /publications/
             {% unless img.path == thumb %}<a href="{{ root }}/{{ img.path }}" target="_blank" rel="noopener noreferrer">{{ img.short_label | default: img.alt | default: 'Highlight' | escape }}</a>{% endunless %}
           {% endfor %}
         </div>
-        {% if pub.youtube_id %}
-          <details class="pub-video">
-            <summary>Watch interview</summary>
-            <iframe src="https://www.youtube-nocookie.com/embed/{{ pub.youtube_id }}" title="{{ pub.title | strip_html | escape }} – Research interview" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
-            {% if interview_url %}<a href="{{ interview_url | escape }}" target="_blank" rel="noopener noreferrer">Open on YouTube ↗</a>{% endif %}
-          </details>
-        {% endif %}
       </div>
+      {% if pub.youtube_id %}
+        <div class="pub-video">
+          <iframe src="https://www.youtube-nocookie.com/embed/{{ pub.youtube_id }}" title="{{ pub.title | strip_html | escape }} – Research interview" width="320" height="180" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+        </div>
+      {% endif %}
     </article>
   {% else %}
     <p>No publications available.</p>

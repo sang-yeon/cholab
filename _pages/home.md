@@ -6,13 +6,11 @@ sitemap: false
 permalink: /
 ---
 
-# Welcome to the Creative Nanobiophotonics & Computing Laboratory
+# Creative Nanobiophotonics & Computing Laboratory
 
-We are driven by curiosity and creativity, with a mission to advance science, engineering, and medicine in the service of humanity.
+At Rice University, we build nanolasers small enough to fit inside living cells. We use light and computation to follow individual cells over time and study how they move, interact, and divide.
 
-Our research lies at the intersection of biology, photonics, and computation. We develop innovative technologies for longitudinal single-cell studies, explore the fundamental limits of nanolasers and light–matter interactions, and advance computational approaches to understanding complex biological and physical systems.
-
-By bringing together experimental biology, optical engineering, semiconductor science, and artificial intelligence, we aim to uncover new scientific principles and create transformative technologies for human health and beyond.
+[Explore our research →]({{ site.url }}{{ site.baseurl }}/research/)
 
 <div class="home-carousel-wrapper" markdown="0">
 

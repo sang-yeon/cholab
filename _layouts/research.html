@@ -3,10 +3,8 @@ layout: textlay
 ---
 
 <div class="research-page">
+  <link rel="stylesheet" href="{{ site.url }}{{ site.baseurl }}/css/research-papers.css">
   <h1 class="research-intro-title">{{ site.data.research.intro_title }}</h1>
-  {% for paragraph in site.data.research.intro_text %}
-  <p class="research-intro-text">{{ paragraph }}</p>
-  {% endfor %}
 
   {% for section in site.data.research.sections %}
   <section class="research-section">
@@ -15,6 +13,18 @@ layout: textlay
       {% for paragraph in section.text %}
       <p>{{ paragraph }}</p>
       {% endfor %}
+      {% assign related = site.data.publications | where: "research_topic", section.topic %}
+      {% if related.size > 0 %}
+        <h3>Selected publications</h3>
+        <ul class="research-papers">
+          {% for paper in related %}
+            <li>
+              <a href="{{ paper.link | escape }}" target="_blank" rel="noopener noreferrer">{{ paper.title }}</a>
+              <span><em>{{ paper.journal_name }}</em> · {{ paper.year }}</span>
+            </li>
+          {% endfor %}
+        </ul>
+      {% endif %}
     </div>
     {% if section.image %}
     {% assign image_url = section.image | prepend: '/images/research/' | prepend: site.baseurl | prepend: site.url | append: '?v=2' %}

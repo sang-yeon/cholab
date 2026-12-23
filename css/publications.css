@@ -5,20 +5,19 @@
   font-size: 16px;
   line-height: 1.42;
 }
-.pub-header, .pub-index, .pub-key, .pub-links {
+.pub-index, .pub-key, .pub-links {
   display: flex;
   flex-wrap: wrap;
   align-items: baseline;
 }
-.pub-header { justify-content: space-between; gap: 8px 24px; }
-.pub-header h1 { margin: 0; font-size: 34px; font-weight: 500; }
 .pub-index {
-  margin: 16px 0 11px;
-  border-block: 1px solid #d7e0e7;
+  margin: 0 0 11px;
+  border-bottom: 1px solid #d7e0e7;
   gap: 0 23px;
   padding: 5px 0;
 }
 .pub-index a { padding: 6px 0; font-weight: 600; }
+.pub-scholar { margin-left: auto; white-space: nowrap; }
 .pub-key { gap: 4px 22px; color: #536270; font-size: 14px; }
 .pub-list h2, .pub-entry { scroll-margin-top: 98px; }
 .pub-list h2 {
@@ -76,16 +75,32 @@
 .pub-links:has(a) { margin-top: 10px; }
 .pub-links a { margin-right: 12px; }
 .pub-links a:not(:last-child) { border-right: 1px solid #bdcad4; padding-right: 12px; }
-.pub-video { margin-top: 8px; }
-.pub-video summary { display: list-item; cursor: pointer; color: #003f63; font-size: 15px; font-weight: 600; }
-.pub-video a { display: inline-block; margin-top: 6px; font-size: 15px; }
-.pub-video iframe { display: block; margin-top: 8px; border: 0; width: min(100%, 480px); aspect-ratio: 16/9; }
+.pub-video {
+  width: min(100%, 320px);
+  grid-column: 2;
+}
+.pub-video iframe {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 16/9;
+  border: 0;
+  border-radius: 6px;
+}
+@media (min-width: 1080px) {
+  .pub-with-video {
+    grid-template-columns: min(28%, 316px) minmax(0, 1fr) min(26%, 320px);
+    column-gap: clamp(20px, 2.3vw, 36px);
+  }
+  .pub-video { grid-column: 3; }
+}
 .pub-patent { padding: 18px 0; }
 .pub-list :focus-visible { outline: 2px solid #28689b; outline-offset: 4px; }
 @media (max-width: 760px) {
   .pub-list { margin-top: 0; font-size: 15px; }
-  .pub-header h1 { font-size: 30px; }
-  .pub-index { gap: 0 18px; margin-top: 12px; }
+  .pub-video { grid-column: 1; justify-self: center; }
+  .pub-scholar { margin-left: 0; }
+  .pub-index { gap: 0 18px; }
   .pub-key { font-size: 13px; gap: 3px 14px; }
   .pub-entry { grid-template-columns: 1fr; gap: 12px; padding: 20px 0; }
   .pub-info { grid-column: 1; }
