@@ -10,7 +10,10 @@
 
   <hr style="margin: 18px 0;">
 
-  <h4>News</h4>
+  <div style="display:flex; align-items:center; gap:6px; flex-wrap:wrap; margin-bottom:12px;">
+    <h4 style="margin:0;">News</h4>
+    {% include instagram.html label="@ricecholab" %}
+  </div>
 
   {% for article in site.data.news limit:2 %}
   <div style="margin-bottom: 14px;">
@@ -20,20 +23,8 @@
   {% endfor %}
 
   <p style="margin-top: 8px; margin-bottom: 20px;">
-    <a href="{{ site.url }}{{ site.baseurl }}/news/">See more news →</a>
+    <a href="{{ site.url }}{{ site.baseurl }}/news/?v=20261223d">See more news →</a>
   </p>
-
-  <hr style="margin: 20px 0;">
-
-  <h4>Instagram</h4>
-  <a href="https://www.instagram.com/ricecholab/" target="_blank" rel="noopener noreferrer" aria-label="Follow @ricecholab on Instagram" style="display:inline-flex; align-items:center; gap:8px; font-weight:600;">
-    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
-      <rect x="2" y="2" width="20" height="20" rx="6"/>
-      <circle cx="12" cy="12" r="4.5"/>
-      <circle cx="18" cy="6" r="1.25" stroke="none" fill="currentColor"/>
-    </svg>
-    @ricecholab ↗
-  </a>
 
   <hr style="margin: 20px 0;">
 

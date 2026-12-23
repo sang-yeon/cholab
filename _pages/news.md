@@ -11,7 +11,7 @@ permalink: /news/
 
 <div class="lab-news" markdown="0">
   <h1 class="sr-only">Lab news</h1>
-  <nav class="news-years" aria-label="Jump to news by year">
+  <nav class="news-years" aria-label="News by year and Instagram">
     {% for item in site.data.news %}
       {% assign item_year = item.date | split: "." | last %}
       {% if item_year != last_link %}
@@ -19,6 +19,7 @@ permalink: /news/
         {% assign last_link = item_year %}
       {% endif %}
     {% endfor %}
+    {% include instagram.html label="Labstagram" %}
   </nav>
   {% assign months = "Jan Feb Mar Apr May Jun Jul Aug Sep Oct Nov Dec" | split: " " %}
   {% for article in site.data.news %}
