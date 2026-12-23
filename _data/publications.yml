@@ -159,8 +159,7 @@
   title: "Poly(catecholamine) Coated CsPbBr3 Perovskite Microlasers: Lasing in Water and Biofunctionalization"
   thumbnail: "images/publications/cho-afm-2021.jpg"
   thumbnail_alt: "Bright-field and fluorescence images of microcrystals and their suspension under UV light"
-  list_image: "images/publications/cho-afm-2021-coated-cube.png"
-  list_alt: "Green perovskite microcube surrounded by a fluorescent yellow lipid bilayer (Fig. 4b)"
+  list_panel: { x: 571, y: 4, w: 269, h: 404, source_width: 848, alt: "Bottle of pNE-coated perovskite microcrystals fluorescing green under a UV lamp (Fig. 1c)" }
   authors: "<strong>S. Cho</strong>, S. H. Yun."
   journal_name: "Advanced Functional Materials"
   journal_info: "31(27), 2101902."
