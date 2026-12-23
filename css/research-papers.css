@@ -28,23 +28,32 @@
 .research-page .research-section + .research-section { border-top: 0; }
 .research-heading {
   display: grid;
-  grid-template-columns: minmax(0,1fr) min(44%, 455px);
+  grid-template-columns: minmax(0,1fr) min(51%, 525px);
   gap: 24px;
   align-items: center;
-  padding-bottom: 13px;
-
+  padding-bottom: 10px;
 }
 .research-heading .research-intro-title { margin: 0; line-height: 1.2; text-wrap: balance; }
 .sponsorship h2 { font-size: 15px; font-weight: 600; color: #476175; margin: 0 0 6px; }
 .sponsor-logos {
   display: grid;
-  grid-template-columns: 1.5fr 1fr 1fr;
+  grid-template-columns: 1.44fr 1.08fr 1fr;
   align-items: center;
-  gap: clamp(12px, 1.6vw, 22px);
+  gap: clamp(16px, 2vw, 26px);
 }
 .sponsor-logos a { display: block; min-width: 0; }
 .sponsor-logos img { display: block; width: 100%; height: auto; margin: 0; border-radius: 0; }
-@media (max-width: 830px) {
+@media (max-width: 900px) {
   .research-heading { grid-template-columns: minmax(0,1fr); gap: 14px; }
-  .sponsorship { width: 100%; max-width: 420px; }
+  .sponsorship { width: 100%; max-width: 525px; }
+}
+@media (max-width: 510px) {
+  .sponsor-logos {
+    grid-template-columns: minmax(0, 1.16fr) minmax(0, 1fr);
+    justify-items: center;
+    gap: 14px 20px;
+  }
+  .sponsor-cprit { width: min(100%, 192px); }
+  .sponsor-nci { width: min(84%, 148px); }
+  .sponsor-aha { grid-area: 1 / 2 / 3 / 3; width: min(100%, 155px); }
 }
