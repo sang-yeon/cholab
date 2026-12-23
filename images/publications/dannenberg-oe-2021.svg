@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 480 240" width="480" height="240">
+  <title>Schematic: Microfluidic droplets carrying different combinations of optical resonators</title>
+  <style>text{font: 19px Arial,sans-serif;fill:#173653;text-anchor:middle} .guide{fill:none;stroke:#406484;stroke-width:1.6}</style>
+  <defs>
+    <g id="drop"><circle r="42" stroke="#4392b2" stroke-width="2" fill="#e8f8ff"/></g>
+    <g id="cavity"><circle r="11" fill="currentColor"/><circle r="8" stroke="white" fill="none"/></g>
+  </defs>
+  <path d="M8 80H95V12H155V73H480V187H155V228H95V180H8" fill="#eef2f6" stroke="#536b82" stroke-width="3"/>
+  <path d="M8 98H77C122 98 122 119 146 119Q186 119 186 130Q186 141 146 141C122 141 122 162 77 162H8" fill="#c5ecf7" stroke="#4392b2" stroke-width="2"/>
+  <path d="M125 20v49m-7-8 7 8 7-8M125 221v-36m-7 8 7-8 7 8" class="guide"/>
+  <use xlink:href="#drop" x="243" y="130"/><use xlink:href="#drop" x="337" y="130"/><use xlink:href="#drop" x="433" y="130"/>
+  <use xlink:href="#cavity" x="30" y="116" color="#ed5546"/>
+  <use xlink:href="#cavity" x="60" y="144" color="#00a18b"/>
+  <use xlink:href="#cavity" x="88" y="124" color="#6354c5"/>
+  <use xlink:href="#cavity" x="223" y="132" color="#00a18b"/>
+  <use xlink:href="#cavity" x="249" y="114" color="#ed5546"/>
+  <use xlink:href="#cavity" x="261" y="147" color="#6354c5"/>
+  <use xlink:href="#cavity" x="319" y="143" color="#ed5546"/>
+  <use xlink:href="#cavity" x="352" y="136" color="#00a18b"/>
+  <use xlink:href="#cavity" x="335" y="110" color="#00a18b"/>
+  <use xlink:href="#cavity" x="418" y="119" color="#6354c5"/>
+  <use xlink:href="#cavity" x="447" y="140" color="#ed5546"/>
+  <text x="321" y="39">Optical resonators</text><path d="M298 47L252 100" class="guide"/>
+  <text x="321" y="221">Encoded droplets</text>
+</svg>

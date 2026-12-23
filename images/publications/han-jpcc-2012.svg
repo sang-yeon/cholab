@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 480 240" width="480" height="240">
+  <title>Schematic: Linear carbon dioxide molecules adsorbed in a porous framework</title>
+  <style>text{font: 19px Arial,sans-serif;fill:#173653;text-anchor:middle} .guide{fill:none;stroke:#406484;stroke-width:1.6}</style>
+  <defs>
+    <g id="unit" stroke="#648ba9" stroke-width="6" fill="none">
+      <path d="M0 0H110V110H0Z"/>
+      <g fill="#175476" stroke="white" stroke-width="1.5"><circle cx="0" cy="0" r="10"/><circle cx="0" cy="110" r="10"/><circle cx="110" cy="0" r="10"/><circle cx="110" cy="110" r="10"/></g>
+    </g>
+    <g id="gas"><path d="M-16 -3H16M-16 3H16" stroke="#344656" stroke-width="2.5"/><circle r="8" fill="#334152"/><circle cx="-20" r="9" fill="#d94746"/><circle cx="20" r="9" fill="#d94746"/></g>
+  </defs>
+  <g transform="translate(155 82)">
+    <g opacity=".48"><use xlink:href="#unit" x="65" y="-57"/><use xlink:href="#unit" x="175" y="-57"/></g>
+    <path d="M0 0l65-57M110 0l65-57M220 0l65-57M0 110l65-57M110 110l65-57M220 110l65-57" stroke="#88adbd" stroke-width="5"/>
+    <use xlink:href="#unit"/><use xlink:href="#unit" x="110"/>
+    <use xlink:href="#gas" transform="translate(53 59) rotate(-33)"/><use xlink:href="#gas" transform="translate(169 38) rotate(36)"/>
+    <use xlink:href="#gas" transform="translate(188 83) rotate(-18)"/>
+  </g>
+  <use xlink:href="#gas" transform="translate(49 117) rotate(20)"/><use xlink:href="#gas" transform="translate(86 62) rotate(-40)"/>
+  <path d="M89 131h46m-9-7 9 7-9 7" class="guide"/>
+  <text x="52" y="167">CO₂</text><text x="288" y="230">Porous framework</text>
+</svg>

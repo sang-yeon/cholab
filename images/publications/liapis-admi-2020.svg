@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 480 240" width="480" height="240">
+  <title>Schematic: Vapor diffuses through a supporting polymer to coat the particle on all sides</title>
+  <style>text{font: 19px Arial,sans-serif;fill:#173653;text-anchor:middle} .guide{fill:none;stroke:#406484;stroke-width:1.6}</style>
+  <defs>
+    <g id="particle"><rect x="-65" y="85" width="130" height="56" rx="8" fill="#486594"/><rect x="-58" y="92" width="116" height="42" rx="4" fill="#779cd0"/></g>
+  </defs>
+  <path d="M14 148H466V190H14Z" fill="#f9d7ab"/><path d="M14 190H466V200H14Z" fill="#718491"/>
+  <path d="M200 110H264m-10-8 10 8-10 8" fill="none" stroke="#334964" stroke-width="3"/>
+  <use xlink:href="#particle" x="109" y="7"/>
+  <rect x="298" y="78" width="144" height="70" rx="15" fill="#19b5aa" stroke="#006e74" stroke-width="2"/>
+  <use xlink:href="#particle" x="370"/>
+  <path d="M282 55V149Q282 172 320 172T351 153M455 55V149Q455 172 420 172T390 153M332 46V73M373 46V73M414 46V73" stroke="#008780" stroke-width="3" stroke-dasharray="5 5" fill="none"/>
+  <text x="109" y="60">Particle</text><text x="370" y="31">Vapor infiltration</text>
+  <text x="110" y="226">Polymer support</text><text x="370" y="226">Conformal coating</text>
+</svg>

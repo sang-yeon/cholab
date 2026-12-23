@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 480 240" width="480" height="240">
+  <title>Schematic: A biocompatible waveguide delivers light into tissue</title>
+  <style>text{font: 19px Arial,sans-serif;fill:#173653;text-anchor:middle} .guide{fill:none;stroke:#406484;stroke-width:1.6}</style>
+  <defs>
+    <pattern id="cells" width="72" height="48" patternUnits="userSpaceOnUse" patternTransform="rotate(-12)">
+      <rect width="72" height="48" fill="#f8dbda"/><ellipse cx="36" cy="24" rx="35" ry="23" fill="#ffede3" stroke="#efb0aa"/><ellipse cx="38" cy="25" rx="11" ry="7" fill="#c58492"/>
+    </pattern>
+    <linearGradient id="light"><stop stop-color="#ffd253"/><stop offset="1" stop-color="#ff8a23" stop-opacity="0"/></linearGradient>
+  </defs>
+  <path d="M178 22Q220 53 280 30T465 28V215Q420 195 365 213T178 212Z" fill="url(#cells)"/>
+  <path d="M25 97H335V143H25Z" fill="#c2eef4" stroke="#2789a0" stroke-width="3"/>
+  <path d="M335 100L465 50V190L335 140Z" fill="url(#light)"/>
+  <path d="M4 120H25L72 102L123 138L174 102L225 138L276 102L327 138L373 138" fill="none" stroke="#f17724" stroke-width="4"/>
+  <text x="89" y="42">Implantable</text><text x="89" y="66">waveguide</text>
+  <path d="M89 73V95" class="guide"/>
+  <text x="95" y="198">Tissue</text><path d="M132 192H202" class="guide"/>
+</svg>
