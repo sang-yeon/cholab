@@ -6,48 +6,23 @@ sitemap: false
 permalink: /internal/
 ---
 
-<div class="internal-page">
-
-<h1>{{ site.data.internal.page_title }}</h1>
-
-{% for paragraph in site.data.internal.intro %}
-<p>{{ paragraph }}</p>
-{% endfor %}
-
-{% if site.data.internal.main_folder %}
-<div class="internal-main-card">
-<h2>{{ site.data.internal.main_folder.title }}</h2>
-<p>{{ site.data.internal.main_folder.description }}</p>
-
-{% if site.data.internal.main_folder.url %}
-<a href="{{ site.data.internal.main_folder.url }}" target="_blank" rel="noopener noreferrer">Open Internal Drive</a>
-{% else %}
-<span class="internal-inprep">In preparation</span>
-{% endif %}
-
-</div>
-{% endif %}
-
-<div class="internal-grid">
-
-{% for item in site.data.internal.resources %}
-<div class="internal-card">
-
-<h3>{{ item.title }}</h3>
-
-{% if item.description %}
-<p>{{ item.description }}</p>
-{% endif %}
-
-{% if item.url %}
-<a href="{{ item.url }}" target="_blank" rel="noopener noreferrer">Open Resource</a>
-{% else %}
-<span class="internal-inprep">In preparation</span>
-{% endif %}
-
-</div>
-{% endfor %}
-
-</div>
-
-</div>
+<main class="internal-page" markdown="0">
+  {% assign folder = site.data.internal.main_folder %}
+  {% if folder %}
+  <header class="internal-folder">
+    <h1>{% if folder.url %}<a href="{{ folder.url | escape }}" target="_blank" rel="noopener noreferrer">{{ folder.title }} ↗</a>{% else %}{{ folder.title }}{% endif %}</h1>
+    {% for paragraph in site.data.internal.intro %}<p>{{ paragraph }}</p>{% endfor %}
+  </header>
+  {% endif %}
+  <div class="internal-grid">
+    {% for item in site.data.internal.resources %}
+    <section>
+      <div class="resource-heading">
+        <h2>{% if item.url %}<a href="{{ item.url | escape }}" target="_blank" rel="noopener noreferrer">{{ item.title }} ↗</a>{% else %}{{ item.title }}{% endif %}</h2>
+        {% unless item.url %}<span class="internal-inprep">In preparation</span>{% endunless %}
+      </div>
+      {% if item.description %}<p>{{ item.description }}</p>{% endif %}
+    </section>
+    {% endfor %}
+  </div>
+</main>

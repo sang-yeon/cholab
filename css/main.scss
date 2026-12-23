@@ -901,107 +901,24 @@ firstp {
   }
 }
 
-/* Internal page */
-.internal-page {
-  padding-top: 24px;
-}
-
-.internal-page h1 {
-  font-size: 32px;
-  font-weight: 500;
-  margin-top: 0;
-  margin-bottom: 18px;
-}
-
-.internal-page h2 {
-  font-size: 24px;
-  font-weight: 500;
-  margin-top: 0;
-  margin-bottom: 10px;
-}
-
-.internal-page h3 {
-  font-size: 21px;
-  font-weight: 500;
-  margin-top: 0;
-  margin-bottom: 10px;
-}
-
-.internal-page p {
-  font-size: 17px;
-  line-height: 1.55;
-}
-
-.internal-main-card {
-  border: 1px solid #e5e5e5;
-  border-radius: 12px;
-  padding: 22px;
-  background: #fafafa;
-  margin-top: 26px;
-  margin-bottom: 28px;
-}
-
-.internal-main-card p {
-  margin-bottom: 12px;
-}
-
+/* Internal resources */
+.internal-page { max-width: 1050px; margin: 6px auto 36px; color: #18364d; }
+.internal-folder { padding: 14px 18px; background: #f1f6f9; border-radius: 6px; }
+.internal-page h1 { font-weight: 500; font-size: 23px; margin: 0; }
+.internal-page h2 { font-weight: 500; font-size: 19px; margin: 0; }
+.internal-page p { color: #455c6c; font-size: 16px; line-height: 1.4; margin: 5px 0 0; }
 .internal-grid {
   display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 22px;
-  margin-top: 28px;
-  margin-bottom: 44px;
+  grid-template-columns: repeat(2,minmax(0,1fr));
+  column-gap: 32px;
+  margin-top: 10px;
 }
-
-.internal-card {
-  border: 1px solid #e5e5e5;
-  border-radius: 10px;
-  padding: 20px;
-  background: #ffffff;
-}
-
-.internal-card p {
-  font-size: 16px;
-  margin-bottom: 12px;
-}
-
-.internal-card a,
-.internal-main-card a {
-  font-size: 16px;
-}
-
-.internal-inprep {
-  display: inline-block;
-  font-size: 15px;
-  color: #595959;
-  font-style: italic;
-}
-
-@media screen and (max-width: 768px) {
-  .internal-page {
-    padding-top: 12px;
-  }
-
-  .internal-page h1 {
-    font-size: 28px;
-  }
-
-  .internal-page h2 {
-    font-size: 22px;
-  }
-
-  .internal-page h3 {
-    font-size: 20px;
-  }
-
-  .internal-page p {
-    font-size: 16px;
-  }
-
-  .internal-grid {
-    grid-template-columns: 1fr;
-    gap: 16px;
-  }
+.internal-grid section { border-bottom: 1px solid #dbe3e9; padding: 15px 0; }
+.resource-heading { display: flex; align-items: baseline; flex-wrap: wrap; gap: 4px 14px; }
+.internal-inprep { font-size: 14px; color: #587183; font-style: italic; }
+@media (max-width: 768px) {
+  .internal-grid { grid-template-columns: 1fr; }
+  .internal-page p { font-size: 15px; }
 }
 
 .jedi-hint {

@@ -15,7 +15,7 @@
       <div>
         <span class="feature-kicker">Latest news · {{ latest.date }}</span>
         <p>{{ latest.headline }}</p>
-        <a href="{{ root }}/news/?v=20261223g">All news →</a>
+        <a href="{{ root }}/news/?v=20261223h">All news →</a>
       </div>
       <img src="{{ root }}/{{ news_image }}" alt="{{ latest.alt | default: latest.images.first.alt | escape }}">
     </article>
@@ -23,22 +23,14 @@
       <div>
         <span class="feature-kicker">{{ paper.journal_name }} · {{ paper.year }}</span>
         <h2><a href="{{ paper.link | escape }}" target="_blank" rel="noopener noreferrer">{{ paper.title }}</a></h2>
-        <a href="{{ root }}/publications/?v=20261223g">All publications →</a>
+        <a href="{{ root }}/publications/?v=20261223h">All publications →</a>
       </div>
       {% if figure %}<img src="{{ root }}/{{ figure }}" alt="{{ paper.thumbnail_alt | default: paper.title | escape }}">{% endif %}
     </article>
-    <article data-slide="Labstagram" class="feature-slide social-slide">
-      <div>
-        <span class="feature-kicker">Labstagram</span>
-        <h2>Life in the Cho Lab</h2>
-        <a href="{{ root }}/labstagram/">View the gallery →</a>
-      </div>
-    </article>
   </div>
-  {% include labstagram.html %}
   <div class="highlight-controls">
     <div class="slide-names">
-      {% assign labels = "Campus,News,Publications,Labstagram" | split: "," %}
+      {% assign labels = "Campus,News,Publications" | split: "," %}
       {% for label in labels %}<button type="button" data-select="{{ label }}" aria-pressed="{{ forloop.first }}">{{ label }}</button>{% endfor %}
     </div>
     <div class="transport">

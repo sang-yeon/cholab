@@ -7,14 +7,14 @@ permalink: /team/
 ---
 
 {% assign root = site.url | append: site.baseurl %}
-<link rel="stylesheet" href="{{ root }}/css/lab-pages.css?v=2">
+<link rel="stylesheet" href="{{ root }}/css/lab-pages.css?v=6">
 
 <div class="lab-directory" markdown="0">
   <header class="lab-heading">
-    <h1>Group Members</h1>
+    <h1 class="sr-only">Team</h1>
+    <p class="directory-intro">We value curiosity, respect, and the joy of discovery. We help each other grow as scientists and engineers.</p>
     <button id="change-portraits" type="button" aria-pressed="false">Jedi Mode</button>
   </header>
-  <p class="directory-intro">We value curiosity, respect, and the joy of discovery. We help each other grow as scientists and engineers.</p>
   {% assign groups = 'team_members,alumni' | split: ',' %}
   {% for group in groups %}
     {% assign members = site.data[group] %}

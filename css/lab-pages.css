@@ -28,7 +28,8 @@
   white-space: nowrap;
 }
 #change-portraits:hover, #change-portraits[aria-pressed="true"] { background: #e9f2f8; }
-.directory-intro { margin: 8px 0 18px; color: var(--muted); }
+.lab-heading { margin: 0 0 12px; }
+.directory-intro { margin: 0; color: var(--muted); }
 .directory-grid {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
@@ -120,7 +121,7 @@
   .apply { order: -1; margin-top: 0; }
   .lab-directory, .lab-news, .lab-openings { margin-top: 0; }
   .lab-heading h1, .lab-directory h2, .lab-news h2 { font-size: 24px; }
-  .directory-intro { font-size: 15px; margin-bottom: 12px; }
+  .directory-intro { font-size: 15px; }
   .person { padding: 13px 0; }
   .update-row { grid-template-columns: 65px minmax(0,1fr); gap: 8px; }
   .update-copy, .lab-openings { font-size: 16px; }
@@ -155,13 +156,6 @@
 }
 
 /* Latest news and the public Instagram profile */
-.news-lead {
-  display: grid;
-  grid-template-columns: minmax(0,1fr) 360px;
-  align-items: start;
-  column-gap: clamp(28px, 3.6vw, 54px);
-}
-.news-lead > * { min-width: 0; }
 .feed-heading {
   display: flex;
   align-items: baseline;
@@ -194,22 +188,6 @@
   height: 450px;
   height: calc(66.67cqw + 213px);
 }
-.news-years .feed-jump { margin-left: auto; }
-.news-lead { border-bottom: 1px solid var(--line); }
-.news-lead .update-row { grid-template-columns: 64px minmax(0,1fr); gap: 10px; }
-.news-lead .update-body { gap: 16px; }
-.news-lead .update-images:not(.gallery), .news-lead .update-body iframe { width: 38%; height: auto; }
-@media (max-width: 1050px) {
-  .news-lead { grid-template-columns: minmax(0,1fr); }
-  .news-lead .labstagram { margin-bottom: 20px; }
-}
-@media (max-width: 820px) {
-  }
-@media (max-width: 660px) {
-  .news-lead .update-row { grid-template-columns: 1fr; gap: 5px; }
-  .news-lead .update-images:not(.gallery), .news-lead .update-body iframe { width: 100%; }
-}
-
 .labstagram-page { max-width: 760px; margin: 0 auto 32px; }
 .labstagram-page h1 { margin: 0; font-size: 30px; color: #18364d; }
 .labstagram-page .feed-heading { margin: 4px 0 8px; }

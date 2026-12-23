@@ -7,11 +7,11 @@ permalink: /news/
 ---
 
 {% assign root = site.url | append: site.baseurl %}
-<link rel="stylesheet" href="{{ root }}/css/lab-pages.css?v=5">
+<link rel="stylesheet" href="{{ root }}/css/lab-pages.css?v=6">
 
 <div class="lab-news" markdown="0">
   <h1 class="sr-only">Lab news</h1>
-  <nav class="news-years" aria-label="News by year and Instagram">
+  <nav class="news-years" aria-label="News by year">
     {% for item in site.data.news %}
       {% assign item_year = item.date | split: "." | last %}
       {% if item_year != last_link %}
@@ -19,11 +19,8 @@ permalink: /news/
         {% assign last_link = item_year %}
       {% endif %}
     {% endfor %}
-    <a class="feed-jump" href="#labstagram">Labstagram ↓</a>
   </nav>
   {% assign months = "Jan Feb Mar Apr May Jun Jul Aug Sep Oct Nov Dec" | split: " " %}
-  <div class="news-lead">
-  <div>
   {% for article in site.data.news %}
     {% assign parts = article.date | split: "." %}
     {% assign month = parts[0] | minus: 1 %}
@@ -61,15 +58,5 @@ permalink: /news/
         {% endif %}
       </div>
     </article>
-    {% if forloop.index == 4 %}
-      </div>
-      {% include labstagram.html %}
-      </div>
-    {% endif %}
   {% endfor %}
-  {% if site.data.news.size < 4 %}
-    </div>
-    {% include labstagram.html %}
-    </div>
-  {% endif %}
 </div>

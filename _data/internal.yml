@@ -1,8 +1,7 @@
 page_title: "Internal"
 
 intro:
-  - "This page provides links to internal Cho Lab resources."
-  - "Access to the linked materials is restricted to authorized lab members. If you do not yet have access, please request access through Google Drive."
+  - "For lab members only. Request access through Google Drive."
 
 main_folder:
   title: "Cho Lab Internal Drive"
@@ -11,15 +10,15 @@ main_folder:
 
 resources:
   - title: "Ordering System"
-    description: "Request supplies, reagents, equipment, and other lab-related purchases."
+    description: "Request supplies, reagents, and equipment."
     url: "https://fredericksycho.pythonanywhere.com"
 
   - title: "Equipment Reservation"
-    description: "Shared equipment schedules, microscope reservation, optics table use, and facility coordination."
+    description: "Reserve microscopes, optics tables, and shared equipment."
 
   - title: "Lab Calendar"
-    description: "Shared calendar for lab meetings, group events, deadlines, equipment schedules, and other important lab activities."
+    description: "Check lab meetings, events, and deadlines."
     
   - title: "AI / Program Repository"
-    description: "Shared repository for lab software, analysis scripts, AI tools, simulation codes, data-processing pipelines, and reusable programming resources."
+    description: "Find analysis scripts, simulation code, and AI tools."
     url:
