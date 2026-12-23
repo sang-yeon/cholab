@@ -201,7 +201,8 @@
   title: "Structure and Optical Properties of Perovskite-Embedded Dual-Phase Microcrystals Synthesized by Sonochemistry"
   thumbnail: "images/publications/cho-commchem-2020.jpg"
   thumbnail_alt: "Figure 1b. Crystal phases and morphologies at different CsBr and PbBr₂ concentrations"
-  list_panel: { x: 683, y: 279, w: 163, h: 123, source_width: 1041, alt: "Octahedral dual-phase microcrystal from Figure 1b" }
+  list_image: "images/publications/cho-commchem-2020-vials.jpg"
+  list_panel: { x: 283, y: 3, w: 266, h: 157, source_width: 552, alt: "Two vials of perovskite microcrystals glowing under UV light (Fig. 4d)" }
   authors: "<strong>S. Cho</strong>, S. H. Yun."
   journal_name: "Communications Chemistry"
   journal_info: "3, 15."
