@@ -7,17 +7,26 @@ permalink: /news/
 ---
 
 {% assign root = site.url | append: site.baseurl %}
-<link rel="stylesheet" href="{{ root }}/css/lab-pages.css">
+<link rel="stylesheet" href="{{ root }}/css/lab-pages.css?v=2">
 
 <div class="lab-news" markdown="0">
   <h1 class="sr-only">Lab news</h1>
+  <nav class="news-years" aria-label="Jump to news by year">
+    {% for item in site.data.news %}
+      {% assign item_year = item.date | split: "." | last %}
+      {% if item_year != last_link %}
+        <a href="#year-{{ item_year }}">{{ item_year }}</a>
+        {% assign last_link = item_year %}
+      {% endif %}
+    {% endfor %}
+  </nav>
   {% assign months = "Jan Feb Mar Apr May Jun Jul Aug Sep Oct Nov Dec" | split: " " %}
   {% for article in site.data.news %}
     {% assign parts = article.date | split: "." %}
     {% assign month = parts[0] | minus: 1 %}
     {% assign year = parts | last %}
     {% if forloop.first or year != prior_year %}
-      <h2>{{ year }}</h2>
+      <h2 id="year-{{ year }}">{{ year }}</h2>
       {% assign prior_year = year %}
     {% endif %}
     <article class="update-row">

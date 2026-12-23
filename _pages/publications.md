@@ -11,8 +11,7 @@ permalink: /publications/
 {% assign years = papers | map: "year" | uniq %}
 
 <div class="pub-list" markdown="0">
-  <link rel="stylesheet" href="{{ root }}/css/publications.css?v=2">
-  <h1 class="sr-only">Publications</h1>
+  <link rel="stylesheet" href="{{ root }}/css/publications.css?v=3">
   <nav class="pub-index" aria-label="Publication years and links">
     {% for year in years %}<a href="#year-{{ year }}">{{ year }}</a>{% endfor %}
     <a href="#patents">Patents</a>
@@ -31,20 +30,21 @@ permalink: /publications/
     {% assign alt = pub.thumbnail_alt | default: pub.image_alt | default: pub.images.first.alt | default: pub.title %}
     <article class="pub-entry{% if pub.youtube_id %} pub-with-video{% endif %}" id="paper-{{ forloop.rindex }}">
       {% if thumb %}
-        <a class="pub-figure" href="{{ root }}/{{ thumb }}?v=2" target="_blank" rel="noopener noreferrer" aria-label="Enlarge figure for {{ pub.title | strip_html | escape }}">
-          <img src="{{ root }}/{{ thumb }}?v=2" alt="{{ alt | strip_html | escape }}" {% if forloop.index > 3 %}loading="lazy"{% endif %} decoding="async">
-          {% if pub.schematic %}<span>Schematic</span>{% endif %}
+        <a class="pub-figure" href="{{ root }}/{{ thumb }}?v=3" target="_blank" rel="noopener noreferrer" aria-label="Enlarge figure for {{ pub.title | strip_html | escape }}">
+          <img src="{{ root }}/{{ thumb }}?v=3" alt="{{ alt | strip_html | escape }}" {% if forloop.index > 3 %}loading="lazy"{% endif %} decoding="async">
         </a>
       {% endif %}
       <div class="pub-info">
         <h3><span>{{ forloop.rindex }}.</span>
           {% if pub.link %}<a href="{{ pub.link | escape }}" target="_blank" rel="noopener noreferrer">{{ pub.title }}</a>{% else %}{{ pub.title }}{% endif %}
         </h3>
-        <div class="pub-authors">{{ pub.authors }}</div>
+        <div class="pub-meta">
+          <div class="pub-authors">{{ pub.authors }}</div>
         <div class="pub-citation">
           {% if pub.journal_name %}<strong><em>{{ pub.journal_name }}</em></strong> {{ pub.journal_info }}{% else %}<em>{{ pub.journal }}</em>{% endif %}
         </div>
         {% if pub.note %}<div class="pub-note">{{ pub.note }}</div>{% endif %}
+        </div>
         <div class="pub-links">
           {% if pub.pdf %}<a href="{{ root }}/{{ pub.pdf }}" target="_blank" rel="noopener noreferrer">PDF</a>{% endif %}
           {% for extra in pub.extra_links %}

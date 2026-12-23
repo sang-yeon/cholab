@@ -7,7 +7,7 @@ permalink: /team/
 ---
 
 {% assign root = site.url | append: site.baseurl %}
-<link rel="stylesheet" href="{{ root }}/css/lab-pages.css">
+<link rel="stylesheet" href="{{ root }}/css/lab-pages.css?v=2">
 
 <div class="lab-directory" markdown="0">
   <header class="lab-heading">
@@ -28,7 +28,7 @@ permalink: /team/
           {% else %}
           <div class="portrait">
           {% endif %}
-            <img src="{{ portrait }}" width="104" height="104" alt="{{ member.name | escape }}" style="object-position: {{ member.photo_position | default: 'center' }}; transform: scale({{ member.photo_zoom | default: 1 }});" {% if group == "alumni" %}loading="lazy"{% endif %}>
+            <img src="{{ portrait }}" width="96" height="96" alt="{{ member.name | escape }}" style="object-position: {{ member.photo_position | default: 'center' }}; transform: scale({{ member.photo_zoom | default: 1 }});" {% if group == "alumni" %}loading="lazy"{% endif %}>
           {% if member.hover_photo %}</button>{% else %}</div>{% endif %}
           <div class="person-info">
             <h3>{{ member.name }}</h3>
