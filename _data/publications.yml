@@ -279,9 +279,15 @@
   pdf: "papers/cho_tibtech_2012.pdf"
   note: "Cover Article."
   extra_links:
-    - label: "KAIST’s Chemistry Undergraduate Lands Cover Article in Leading International Journal"
-      short_label: "KAIST News"
+    - label: "KAIST Chemistry · 2012 coverage of the malaria cover article (Korean)"
+      short_label: "KAIST Chemistry (KO)"
+      url: "https://chem.kaist.ac.kr/research_results/view/page/22/id/35"
+    - label: "KAIST News · 2012 cover article announcement (Korean)"
+      short_label: "KAIST News (KO)"
       url: "https://news.kaist.ac.kr/news/html/news/?mode=V&mng_no=2793"
+    - label: "KAIST News · 2026 feature on undergraduate research featuring the 2012 malaria paper (English)"
+      short_label: "KAIST Feature (EN, 2026)"
+      url: "https://news.kaist.ac.kr/newsen/html/news/?mode=V&mng_no=65530"
   image: "images/publications/trend_cover.jpg"
   list_size: cover
   image_alt: "Trends in Biotechnology cover"
