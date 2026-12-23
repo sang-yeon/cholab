@@ -15,7 +15,7 @@
       <div>
         <span class="feature-kicker">Latest news · {{ latest.date }}</span>
         <p>{{ latest.headline }}</p>
-        <a href="{{ root }}/news/?v=20261223h">All news →</a>
+        <a href="{{ root }}/news/?v=20261223k">All news →</a>
       </div>
       <img src="{{ root }}/{{ news_image }}" alt="{{ latest.alt | default: latest.images.first.alt | escape }}">
     </article>
@@ -23,7 +23,7 @@
       <div>
         <span class="feature-kicker">{{ paper.journal_name }} · {{ paper.year }}</span>
         <h2><a href="{{ paper.link | escape }}" target="_blank" rel="noopener noreferrer">{{ paper.title }}</a></h2>
-        <a href="{{ root }}/publications/?v=20261223h">All publications →</a>
+        <a href="{{ root }}/publications/?v=20261223k">All publications →</a>
       </div>
       {% if figure %}<img src="{{ root }}/{{ figure }}" alt="{{ paper.thumbnail_alt | default: paper.title | escape }}">{% endif %}
     </article>

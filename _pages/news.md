@@ -7,7 +7,7 @@ permalink: /news/
 ---
 
 {% assign root = site.url | append: site.baseurl %}
-<link rel="stylesheet" href="{{ root }}/css/lab-pages.css?v=6">
+<link rel="stylesheet" href="{{ root }}/css/lab-pages.css?v=7">
 
 <div class="lab-news" markdown="0">
   <h1 class="sr-only">Lab news</h1>
