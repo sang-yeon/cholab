@@ -28,8 +28,6 @@
 .research-page .research-section + .research-section { border-top: 0; }
 .research-heading .research-intro-title {
   margin: 0;
-  padding-bottom: 12px;
-  border-bottom: 1px solid #afc1ce;
   line-height: 1.2;
   text-wrap: balance;
 }
@@ -55,8 +53,8 @@
 }
 .sponsor-logos a { display: block; min-width: 0; }
 .sponsor-logos img { display: block; width: 100%; height: auto; margin: 0; border-radius: 0; }
-.research-text h2 { display: flex; gap: .35em; line-height: 1.2; }
-.research-number { color: #005f73; font-weight: 600; }
+.research-text h2 { display: flex; gap: .35em; line-height: 1.2; color: #000; }
+.research-number { color: inherit; }
 .research-video iframe {
   display: block;
   width: 100%;
