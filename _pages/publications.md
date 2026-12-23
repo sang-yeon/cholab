@@ -49,20 +49,26 @@ permalink: /publications/
         {% if pub.note %}<div class="pub-note">{{ pub.note }}</div>{% endif %}
         <div class="pub-links">
           {% if pub.pdf %}<a href="{{ root }}/{{ pub.pdf }}" target="_blank" rel="noopener noreferrer">PDF</a>{% endif %}
+          {% assign interview_url = nil %}
           {% for extra in pub.extra_links %}
+            {% if extra.video_link and pub.youtube_id %}
+              {% assign interview_url = extra.url %}
+              {% continue %}
+            {% endif %}
             <a href="{{ extra.url | escape }}" target="_blank" rel="noopener noreferrer" title="{{ extra.label | escape }}">{{ extra.short_label | default: extra.label | escape }}</a>
           {% endfor %}
           {% if pub.image and pub.image != thumb %}
             <a href="{{ root }}/{{ pub.image }}" target="_blank" rel="noopener noreferrer">{{ pub.image_alt | default: 'Cover' | escape }}</a>
           {% endif %}
           {% for img in pub.images %}
-            {% unless img.path == thumb %}<a href="{{ root }}/{{ img.path }}" target="_blank" rel="noopener noreferrer">{{ img.alt | default: 'Highlight' | escape }}</a>{% endunless %}
+            {% unless img.path == thumb %}<a href="{{ root }}/{{ img.path }}" target="_blank" rel="noopener noreferrer">{{ img.short_label | default: img.alt | default: 'Highlight' | escape }}</a>{% endunless %}
           {% endfor %}
         </div>
         {% if pub.youtube_id %}
           <details class="pub-video">
             <summary>Watch interview</summary>
             <iframe src="https://www.youtube-nocookie.com/embed/{{ pub.youtube_id }}" title="{{ pub.title | strip_html | escape }} – Research interview" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+            {% if interview_url %}<a href="{{ interview_url | escape }}" target="_blank" rel="noopener noreferrer">Open on YouTube ↗</a>{% endif %}
           </details>
         {% endif %}
       </div>

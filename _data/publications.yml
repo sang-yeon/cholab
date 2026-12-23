@@ -13,6 +13,7 @@
     - label: "Rice News"
       url: "https://news.rice.edu/news/2026/rice-researchers-help-develop-lasers-near-physical-limits-miniaturization-opening-new"
     - label: "YouTube Interview"
+      video_link: true
       url: "https://www.youtube.com/watch?v=bN9i9CRax1Q"
     - label: "Arxiv Preprint"
       short_label: "arXiv"
@@ -33,6 +34,7 @@
       short_label: "arXiv"
       url: "https://arxiv.org/abs/2507.08180"
     - label: "Journal Front Cover"
+      short_label: "Journal issue"
       url: "https://pubs.acs.org/toc/apchd5/13/9"
   image: "images/publications/ACS_Photonics_Cover.jpeg"
   image_alt: "ACS Photonics journal cover"
@@ -133,6 +135,7 @@
     - path: "images/publications/mgh_snap.png"
       height: "200px"
       alt: "MGH Snapshot of Science highlight"
+      short_label: "Press clipping"
 
 - year: "2021"
   title: "Poly(catecholamine) Coated CsPbBr3 Perovskite Microlasers: Lasing in Water and Biofunctionalization"
@@ -223,9 +226,11 @@
     - path: "images/publications/nature_mention.png"
       height: "200px"
       alt: "Nature news highlight"
+      short_label: "Nature clipping"
     - path: "images/publications/HST_mention.png"
       height: "200px"
       alt: "MIT HST news highlight"
+      short_label: "HST clipping"
 
 - year: "2013"
   title: "Simple Super-resolution Live-Cell Imaging Based on Diffusion-Assisted Förster Resonance Energy Transfer"

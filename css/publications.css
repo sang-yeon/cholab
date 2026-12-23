@@ -77,7 +77,8 @@
 .pub-links a { margin-right: 12px; }
 .pub-links a:not(:last-child) { border-right: 1px solid #bdcad4; padding-right: 12px; }
 .pub-video { margin-top: 8px; }
-.pub-video summary { cursor: pointer; color: #003f63; font-size: 15px; }
+.pub-video summary { display: list-item; cursor: pointer; color: #003f63; font-size: 15px; font-weight: 600; }
+.pub-video a { display: inline-block; margin-top: 6px; font-size: 15px; }
 .pub-video iframe { display: block; margin-top: 8px; border: 0; width: min(100%, 480px); aspect-ratio: 16/9; }
 .pub-patent { padding: 18px 0; }
 .pub-list :focus-visible { outline: 2px solid #28689b; outline-offset: 4px; }
