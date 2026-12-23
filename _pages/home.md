@@ -6,4 +6,6 @@ sitemap: false
 permalink: /
 ---
 
-# At Rice University, we build creative photonic tools to track living cells and use computation to predict how they behave.
+# **Welcome to Cho Lab**, the Creative Nanobiophotonics & Computing Laboratory at Rice University.
+
+We build creative photonic tools to track living cells and use computation to predict how they behave.
