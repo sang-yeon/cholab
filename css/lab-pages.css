@@ -75,9 +75,9 @@
 .lab-news { margin-top: 0; }
 .lab-news h2 { font-size: 23px; padding-bottom: 5px; margin-top: 24px; }
 .lab-news h2:first-of-type { margin-top: 0; }
-.update-row { display: grid; grid-template-columns: 85px minmax(0,1fr); gap: 18px; padding: 18px 0; }
+.update-row { display: grid; align-items: baseline; grid-template-columns: 85px minmax(0,1fr); gap: 18px; padding: 18px 0; }
 .update-row time { color: #40637a; font-weight: 600; font-size: 16px; }
-.update-body { display: flex; align-items: center; gap: 24px; }
+.update-body { display: flex; align-items: flex-start; gap: 24px; }
 .update-copy { flex: 1; min-width: 0; font-size: 17px; }
 .update-copy p { margin: 0; text-wrap: pretty; }
 .update-copy a { font-weight: 600; }
