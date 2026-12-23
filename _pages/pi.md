@@ -8,7 +8,7 @@ permalink: /pi/
 
 {% assign root = site.url | append: site.baseurl %}
 {% assign pi = site.data.pi %}
-<link rel="stylesheet" href="{{ root }}/css/pi.css?v=3">
+<link rel="stylesheet" href="{{ root }}/css/pi.css?v=4">
 <main class="faculty" markdown="0">
   <header class="faculty-intro">
     <img class="faculty-photo" src="{{ root }}/{{ pi.photo }}" width="1284" height="1243" alt="{{ pi.name | escape }}">

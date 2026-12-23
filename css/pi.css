@@ -34,6 +34,8 @@
 .faculty .institution + .institution { margin-top: 19px; }
 .faculty .institution-marks { display: flex; align-items: center; justify-content: center; gap: 6px; }
 .faculty .paired .institution-logo { width: 36px; height: 39px; }
+/* Match the square MGH artwork to the height of the taller HMS shield. */
+.faculty .paired .institution-logo[src$="mgh.png"] { transform: scale(1.11); }
 .faculty .institution-logo { justify-self: center; width: 50px; height: 41px; object-fit: contain; margin-top: 2px; }
 .faculty .institution-logo[src$="kaist.png"] { width: 54px; height: 54px; margin: -4px 0 0; }
 .faculty .unit { font-size: 15px; color: #526878; margin-bottom: 3px; }
@@ -67,6 +69,7 @@
   .faculty .institution { grid-template-columns: 58px minmax(0,1fr); gap: 10px; }
   .faculty .institution-marks { gap: 4px; }
   .faculty .paired .institution-logo { width: 27px; height: 30px; }
+  .faculty .paired .institution-logo[src$="mgh.png"] { transform: scale(1.13); }
   .faculty .institution-logo { width: 42px; height: 36px; }
   .faculty .institution-logo[src$="kaist.png"] { width: 46px; height: 46px; }
   .faculty .roles li + li { margin-top: 6px; }
