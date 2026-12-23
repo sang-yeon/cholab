@@ -139,3 +139,17 @@
   .person { grid-template-columns: 23% minmax(0, 1fr); align-items: start; }
   .lab-heading { flex-wrap: wrap; }
 }
+
+.update-body.update-document { display: block; min-width: 0; }
+.news-announcement { margin: 10px 0 0; width: 100%; }
+.news-announcement a { display: block; cursor: zoom-in; }
+.news-announcement span { display: inline-block; font-size: 15px; font-weight: 600; padding: 3px 0 10px; }
+.news-announcement img {
+  display: block;
+  width: 100%;
+  height: auto;
+  max-width: 1275px;
+  margin: 0;
+  border: 1px solid var(--line);
+  border-radius: 0;
+}

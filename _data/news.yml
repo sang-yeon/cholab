@@ -94,6 +94,6 @@
 - date: "08.2025"
   headline: 'Dr. Cho was promoted to Assistant Professor at the Wellman Center for Photomedicine at Massachusetts General Hospital and Harvard Medical School, and the Cho Lab was launched.'
   image: "images/newspic/wellman_promotion.png"
-  width: "300px"
+  full_width: true
   alt: "Announcement of Dr. Cho's promotion to Assistant Professor and launch of the Cho Lab"
   link: "/news/"

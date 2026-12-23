@@ -7,7 +7,7 @@ permalink: /news/
 ---
 
 {% assign root = site.url | append: site.baseurl %}
-<link rel="stylesheet" href="{{ root }}/css/lab-pages.css?v=2">
+<link rel="stylesheet" href="{{ root }}/css/lab-pages.css?v=3">
 
 <div class="lab-news" markdown="0">
   <h1 class="sr-only">Lab news</h1>
@@ -31,7 +31,7 @@ permalink: /news/
     {% endif %}
     <article class="update-row">
       <time datetime="{{ year }}-{{ parts[0] }}{% if parts.size == 3 %}-{{ parts[1] }}{% endif %}">{{ months[month] }}{% if parts.size == 3 %} {{ parts[1] | plus: 0 }}{% endif %}</time>
-      <div class="update-body">
+      <div class="update-body{% if article.full_width %} update-document{% endif %}">
         <div class="update-copy">
           <p>{{ article.headline }}</p>
           {% for pdf in article.pdfs %}<a href="{{ root }}/{{ pdf }}" target="_blank" rel="noopener noreferrer">View PDF</a>{% endfor %}
@@ -39,7 +39,14 @@ permalink: /news/
         {% if article.youtube_id %}
           <iframe src="https://www.youtube-nocookie.com/embed/{{ article.youtube_id }}" title="Cho Lab research interview" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
         {% endif %}
-        {% if article.image or article.images %}
+        {% if article.full_width and article.image %}
+          <figure class="news-announcement">
+            <a href="{{ root }}/{{ article.image }}" target="_blank" rel="noopener noreferrer">
+              <span>Open full-size announcement ↗</span>
+              <img src="{{ root }}/{{ article.image }}" alt="{{ article.alt | escape }}" loading="lazy" width="1275" height="1650">
+            </a>
+          </figure>
+        {% elsif article.image or article.images %}
           <div class="update-images{% if article.images.size > 1 %} gallery{% endif %}">
             {% if article.image %}
               <a href="{{ root }}/{{ article.image }}" target="_blank" rel="noopener noreferrer"><img loading="lazy" src="{{ root }}/{{ article.image }}" alt="{{ article.alt | escape }}"></a>
