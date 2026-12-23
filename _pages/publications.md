@@ -11,7 +11,7 @@ permalink: /publications/
 {% assign years = papers | map: "year" | uniq %}
 
 <div class="pub-list" markdown="0">
-  <link rel="stylesheet" href="{{ root }}/css/publications.css?v=6">
+  <link rel="stylesheet" href="{{ root }}/css/publications.css?v=7">
   <nav class="pub-index" aria-label="Publication years and links">
     {% for year in years %}<a href="#year-{{ year }}">{{ year }}</a>{% endfor %}
     <a href="#patents">Patents</a>
@@ -31,7 +31,7 @@ permalink: /publications/
     {% assign alt = panel.alt | default: pub.list_alt | default: pub.thumbnail_alt | default: pub.image_alt | default: pub.images.first.alt | default: pub.title %}
     <article class="pub-entry{% if pub.youtube_id %} pub-with-video{% endif %}" id="paper-{{ forloop.rindex }}">
       {% if thumb %}
-        <a class="pub-figure" href="{{ root }}/{{ thumb }}?v=3" target="_blank" rel="noopener noreferrer" aria-label="Enlarge figure for {{ pub.title | strip_html | escape }}">
+        <a class="pub-figure{% if pub.list_size %} pub-figure-{{ pub.list_size }}{% endif %}" href="{{ root }}/{{ pub.list_image | default: thumb }}?v=3" target="_blank" rel="noopener noreferrer" aria-label="Enlarge figure for {{ pub.title | strip_html | escape }}">
           {% if panel %}<span class="pub-panel" style="--x:{{ panel.x }};--y:{{ panel.y }};--w:{{ panel.w }};--h:{{ panel.h }};--source:{{ panel.source_width }}">{% endif %}
           <img src="{{ root }}/{{ pub.list_image | default: thumb }}?v=3" alt="{{ alt | strip_html | escape }}" {% if forloop.index > 3 %}loading="lazy"{% endif %} decoding="async">
           {% if panel %}</span>{% endif %}

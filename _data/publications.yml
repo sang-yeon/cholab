@@ -48,6 +48,7 @@
   research_topic: "cells"
   title: "Half-Wave Nanolasers and Intracellular Plasmonic Lasing Particles"
   thumbnail: "images/publications/cho-natnano-2025.jpg"
+  list_size: compact
   thumbnail_alt: "Isolated gold-coated laser particle and its side-view electron micrograph"
   list_panel: { x: 5, y: 74, w: 216, h: 125, source_width: 733, alt: "Isolated gold-coated laser particle" }
   authors: "<strong>S. Cho</strong>, N. Martino, S. H. Yun."
@@ -126,8 +127,8 @@
   title: "Submicrometer Perovskite Plasmonic Lasers at Room Temperature"
   thumbnail: "images/publications/cho-sciadv-2021.jpg"
   thumbnail_alt: "Perovskite cube and plate on gold substrates"
-  list_image: "images/publications/cho-sciadv-2021-device.jpg"
-  list_alt: "Electron micrograph of a submicrometer perovskite plasmonic laser"
+  list_image: "images/publications/cho-sciadv-2021-photoluminescence.png"
+  list_alt: "Two-photon photoluminescence from a perovskite microplate on gold (Fig. 7A)"
   authors: "<strong>S. Cho</strong>, Y. Yang, M. Soljačić, S. H. Yun."
   journal_name: "Science Advances"
   journal_info: "7, eabf3362."
@@ -251,7 +252,7 @@
   title: "Simple Super-resolution Live-Cell Imaging Based on Diffusion-Assisted Förster Resonance Energy Transfer"
   thumbnail: "images/publications/cho-scirep-2013.jpg"
   thumbnail_alt: "Wide-field and dSOFI micrographs of the same cell"
-  list_panel: { x: 305, y: 0, w: 295, h: 297, source_width: 600, alt: "Super-resolution dSOFI image of a cell" }
+  list_panel: { x: 0, y: 0, w: 296, h: 297, source_width: 600, alt: "Wide-field fluorescence image of actin in a live cell" }
   authors: "<strong>S. Cho</strong><sup>*</sup>, J. D. Jang<sup>*</sup>, C. Song, H. Lee, P. Ganesan, T.-Y. Yoon, M. W. Kim, M. Choi, H. Ihee, W. D. Heo, Y. K. Park."
   journal_name: "Scientific Reports"
   journal_info: "3(1), 1208."
@@ -275,6 +276,7 @@
       short_label: "KAIST News"
       url: "https://news.kaist.ac.kr/news/html/news/?mode=V&mng_no=2793"
   image: "images/publications/trend_cover.jpg"
+  list_size: cover
   image_alt: "Trends in Biotechnology cover"
   image_height: "200px"
 
