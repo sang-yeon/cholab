@@ -238,7 +238,7 @@
   link: "https://journals.aps.org/prl/abstract/10.1103/PhysRevLett.117.193902"
   pdf: "papers/cho_prl_2016.pdf"
   extra_links:
-    - label: "Highlighted in Nature"
+    - label: "Nature Research Highlight"
       url: "https://www.nature.com/articles/539332b"
     - label: "MIT News"
       url: "https://news.mit.edu/2016/laser-particles-illuminate-tissues-1107"
@@ -246,10 +246,6 @@
       url: "https://physics.aps.org/articles/v9/128"
   note: "PRL Editors' Suggestion."
   images:
-    - path: "images/publications/nature_mention.png"
-      height: "200px"
-      alt: "Nature news highlight"
-      short_label: "Nature clipping"
     - path: "images/publications/HST_mention.png"
       height: "200px"
       alt: "MIT HST news highlight"
