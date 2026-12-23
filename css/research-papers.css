@@ -25,13 +25,14 @@
 .research-papers a { text-wrap: pretty; }
 .research-papers span { display: block; color: #526270; font-size: 14px; margin-top: 3px; }
 
+.research-page .research-section + .research-section { border-top: 0; }
 .research-heading {
   display: grid;
   grid-template-columns: minmax(0,1fr) min(44%, 455px);
   gap: 24px;
   align-items: center;
   padding-bottom: 13px;
-  border-bottom: 1px solid #d9e1e6;
+
 }
 .research-heading .research-intro-title { margin: 0; line-height: 1.2; text-wrap: balance; }
 .sponsorship h2 { font-size: 15px; font-weight: 600; color: #476175; margin: 0 0 6px; }
