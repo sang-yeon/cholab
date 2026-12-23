@@ -201,8 +201,8 @@
   title: "Structure and Optical Properties of Perovskite-Embedded Dual-Phase Microcrystals Synthesized by Sonochemistry"
   thumbnail: "images/publications/cho-commchem-2020.jpg"
   thumbnail_alt: "Figure 1b. Crystal phases and morphologies at different CsBr and PbBr₂ concentrations"
-  list_image: "images/publications/cho-commchem-2020-vials.jpg"
-  list_panel: { x: 283, y: 3, w: 266, h: 157, source_width: 552, alt: "Two vials of perovskite microcrystals glowing under UV light (Fig. 4d)" }
+  list_image: "images/publications/cho-commchem-2020-ultrasonication.png"
+  list_panel: { x: 48, y: 0, w: 618, h: 382, source_width: 683, alt: "Ultrasonication of CsBr and PbBr₂ in DMF (Fig. 1a)" }
   authors: "<strong>S. Cho</strong>, S. H. Yun."
   journal_name: "Communications Chemistry"
   journal_info: "3, 15."

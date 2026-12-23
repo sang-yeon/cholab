@@ -26,7 +26,7 @@
           <span class="feature-kicker">{{ paper.journal_name }} · {{ paper.year }}</span>
           <h2><a href="{{ paper.link | escape }}" target="_blank" rel="noopener noreferrer">{{ paper.title }}</a></h2>
           {% if paper.banner_summary %}<p class="paper-summary">{{ paper.banner_summary | escape }}</p>{% endif %}
-          <a href="{{ root }}/publications/?v=20261223x">All publications →</a>
+          <a href="{{ root }}/publications/?v=20261223y">All publications →</a>
         </div>
         {% if figure %}<img src="{{ root }}/{{ figure }}" alt="{{ paper.thumbnail_alt | default: paper.title | escape }}">{% endif %}
       </article>
