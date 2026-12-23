@@ -1,6 +1,7 @@
 - year: "2026"
   research_topic: "nanolasers"
   title: "Half-wave plasmonic nanolasers near the localization limit"
+  banner_summary: "To test how small a laser can be, we demonstrated lasing in a particle about 115 nm long."
   thumbnail: "images/publications/cho-optica-2026.jpg"
   thumbnail_alt: "InP nanolaser on a gold film and an electron micrograph of a nanoscale laser particle"
   authors: "<strong>S. Cho</strong>, S. H. Yun<sup>+</sup>."

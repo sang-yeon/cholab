@@ -1,5 +1,5 @@
 name: "Sangyeon (Fred) Cho, 조상연"
-title: "Assistant Professor, CPRIT Rising Star Scholar"
+title: "Assistant Professor of Bioengineering"
 department: "Department of Bioengineering"
 department_url: "https://bioengineering.rice.edu/"
 affiliations:
@@ -26,18 +26,18 @@ photo: "images/pi/headshot_cho.jpg"
 
 appointments:
   - institution: "Rice University"
-    logo: rice
+    logo: rice.png
     unit: "Department of Bioengineering"
     roles:
       - title: "Assistant Professor"
         period: "Jul 2026 – Present"
   - institution: "Harvard Medical School"
-    logo: hms
+    logo: hms.jpg
     roles:
       - title: "Assistant Professor"
         period: "Jun 2025 – Jun 2026"
   - institution: "Massachusetts General Hospital"
-    logo: mgh
+    logo: mgh.png
     unit: "Wellman Center for Photomedicine"
     roles:
       - title: "Assistant Professor"
@@ -46,25 +46,16 @@ appointments:
         period: "Nov 2023 – Jun 2025"
       - title: "Postdoctoral Fellow"
         period: "Jun 2019 – Nov 2023"
-        note: "Mentor: Prof. Seok-Hyun (Andy) Yun"
 
 education:
-  - institution: "Harvard–MIT Health Sciences and Technology (HST)"
-    logo: hst
-    degree: "Ph.D. in Medical Engineering and Medical Physics (MEMP)"
+  - institution: "Harvard–MIT Health Sciences and Technology"
+    logo: hst.png
+    degree: "Ph.D. in Medical Engineering and Medical Physics"
     period: "2014–2019"
-    details_label: "Advisor and thesis committee"
-    details:
-      - "Advisor: Prof. Seok-Hyun (Andy) Yun"
-      - "Thesis committee: Moungi Bawendi (MIT Chemistry, 2023 Nobel laureate), Marin Soljačić (MIT Physics), and Hakho Lee (MGH Systems Biology)."
   - institution: "KAIST"
-    logo: kaist
+    logo: kaist.png
     degree: "B.S. in Chemistry"
     period: "2008–2014"
-    details_label: "Advisors and service"
-    details:
-      - "Advisors: Profs. Yongkeun (Paul) Park and Hyotcherl Ihee, Korea Advanced Institute of Science and Technology."
-      - "Studies included a 23-month break for mandatory military service as a firefighter."
 
 awards:
   - year: "2026"

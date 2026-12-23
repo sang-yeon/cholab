@@ -96,10 +96,14 @@
 .slide-names button[aria-pressed="true"] { background: #123f60; color: white; }
 .transport button { width: 32px; padding: 0; font-size: 23px; }
 .transport .play-toggle { font-size: 14px; }
-.home-news-list { display: grid; grid-template-columns: 1fr 1fr; gap: 40px; }
-@media (max-width: 900px) {
-  .home-news-list { grid-template-columns: 1fr; gap: 2px; }
+.feature-slide .paper-summary {
+  font-size: clamp(16px, 1.5vw, 19px);
+  line-height: 1.42;
+  font-weight: 400;
+  color: #324c60;
+  margin: 0 0 19px;
 }
+.feature-slide h2:has(+ .paper-summary) { margin-bottom: 10px; }
 @media (max-width: 700px) {
   .home-page { padding: 0 6px; }
   .campus-slide { min-height: 330px; }

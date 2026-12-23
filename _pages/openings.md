@@ -28,7 +28,7 @@ permalink: /openings/
       {% endif %}
       <div class="apply">
         <h2>{{ openings.application.heading }}</h2>
-        <p>Email Prof. Cho at <a href="mailto:{{ contact.email }}">{{ contact.email }}</a> with the following materials.</p>
+        <p>Send the following materials to <strong>{{ contact.email | replace: '@', ' at ' }}</strong>.</p>
         <ul>{% for item in openings.application.materials %}<li>{{ item }}</li>{% endfor %}</ul>
       </div>
     </aside>
@@ -37,7 +37,7 @@ permalink: /openings/
     <div>
       <h2>Contact</h2>
       <p><strong>{{ contact.name }}</strong><br>{{ contact.title }}, {{ contact.department }}<br>{{ contact.institution }}</p>
-      <p><a href="mailto:{{ contact.email }}">{{ contact.email }}</a><br>Office {{ contact.office }}<br>{{ contact.location }}</p>
+      <p><strong>{{ contact.email | replace: '@', ' at ' }}</strong><br>Office {{ contact.office }}<br>{{ contact.location }}</p>
     </div>
     <iframe src="https://maps.google.com/maps?q={{ openings.map.query | url_encode }}&amp;z=15&amp;output=embed" title="{{ openings.map.title | escape }}" loading="lazy" allowfullscreen referrerpolicy="no-referrer-when-downgrade"></iframe>
   </section>
