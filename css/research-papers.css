@@ -26,34 +26,48 @@
 .research-papers span { display: block; color: #526270; font-size: 14px; margin-top: 3px; }
 
 .research-page .research-section + .research-section { border-top: 0; }
-.research-heading {
-  display: grid;
-  grid-template-columns: minmax(0,1fr) min(51%, 525px);
-  gap: 24px;
-  align-items: center;
-  padding-bottom: 10px;
+.research-heading .research-intro-title {
+  margin: 0;
+  padding-bottom: 12px;
+  border-bottom: 1px solid #afc1ce;
+  line-height: 1.2;
+  text-wrap: balance;
 }
-.research-heading .research-intro-title { margin: 0; line-height: 1.2; text-wrap: balance; }
-.sponsorship h2 { font-size: 15px; font-weight: 600; color: #476175; margin: 0 0 6px; }
+.sponsorship {
+  display: flex;
+  align-items: center;
+  gap: clamp(24px, 4vw, 60px);
+  margin: 16px 0 8px;
+}
+.sponsorship h2 {
+  margin: 0;
+  font-size: 18px;
+  font-weight: 600;
+  color: #36566d;
+}
 .sponsor-logos {
   display: grid;
-  grid-template-columns: 1.44fr 1.08fr 1fr;
+  width: 100%;
+  max-width: 600px;
+  grid-template-columns: 1.44fr 1.13fr 1fr;
   align-items: center;
-  gap: clamp(16px, 2vw, 26px);
+  gap: clamp(24px, 4vw, 60px);
 }
 .sponsor-logos a { display: block; min-width: 0; }
 .sponsor-logos img { display: block; width: 100%; height: auto; margin: 0; border-radius: 0; }
-@media (max-width: 900px) {
-  .research-heading { grid-template-columns: minmax(0,1fr); gap: 14px; }
-  .sponsorship { width: 100%; max-width: 525px; }
+.research-text h2 { display: flex; gap: .35em; line-height: 1.2; }
+.research-number { color: #005f73; font-weight: 600; }
+.research-video iframe {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 16 / 9;
+  border: 0;
+  background: #102739;
 }
-@media (max-width: 510px) {
-  .sponsor-logos {
-    grid-template-columns: minmax(0, 1.16fr) minmax(0, 1fr);
-    justify-items: center;
-    gap: 14px 20px;
-  }
-  .sponsor-cprit { width: min(100%, 192px); }
-  .sponsor-nci { width: min(84%, 148px); }
-  .sponsor-aha { grid-area: 1 / 2 / 3 / 3; width: min(100%, 155px); }
+.research-video a { display: inline-block; margin-top: 5px; font-size: 14px; }
+@media (max-width: 740px) {
+  .sponsorship { display: block; margin: 12px 0; }
+  .sponsorship h2 { margin-bottom: 10px; font-size: 16px; }
+  .sponsor-logos { gap: 3vw; }
 }

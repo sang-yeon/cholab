@@ -41,11 +41,13 @@
   position: absolute;
   bottom: 0;
   right: 0;
-  left: 0;
-  padding: 42px 18px 12px;
+  margin: 0;
+  padding: 26px 14px 9px 56px;
   color: white !important;
-  background: linear-gradient(transparent, rgba(0,18,27,.6));
-  font-size: 13px;
+  background: radial-gradient(ellipse at right bottom, rgba(0, 12, 24, .6), transparent 73%);
+  text-shadow: 0 1px 3px #00121b, 0 0 5px #00121b;
+  white-space: nowrap;
+  font-size: 13px !important;
 }
 .feature-slide {
   display: grid;

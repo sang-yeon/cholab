@@ -14,12 +14,9 @@ sections:
 
   - question: "How small can a laser be?"
     topic: "nanolasers"
-    image: "research2.png"
-    image_width: 1864
-    image_height: 864
-    image_alt: "Laser cavity sizes from a meter-scale gas laser to a half-wavelength nanolaser."
+    youtube_id: "bN9i9CRax1Q"
     text:
-      - "Each barcode needs a laser small enough to fit inside a cell yet bright enough to read. We explore that limit by building lasers smaller than the wavelength of the light they emit."
+      - "To shrink these optical barcodes, we built a laser just 115 nm long. In this interview, we explain how it works."
 
   - question: "Can we predict how complex systems behave?"
     topic: "computation"
