@@ -29,7 +29,7 @@ layout: textlay
       {% for paragraph in section.text %}
       <p>{{ paragraph }}</p>
       {% endfor %}
-      {% assign related = site.data.publications | where: "research_topic", section.topic %}
+      {% assign related = site.data.publications | where_exp: "paper", "paper.research_topics contains section.topic" %}
       {% if related.size > 0 %}
         <h3>Selected publications</h3>
         <ul class="research-papers">

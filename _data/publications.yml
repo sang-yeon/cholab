@@ -1,5 +1,5 @@
 - year: "2026"
-  research_topic: "nanolasers"
+  research_topics: ["nanolasers"]
   title: "Half-wave plasmonic nanolasers near the localization limit"
   banner_summary: "To test how small a laser can be, we demonstrated lasing in a particle about 115 nm long."
   thumbnail: "images/publications/cho-optica-2026.jpg"
@@ -45,7 +45,7 @@
   image_height: "200px"
 
 - year: "2025"
-  research_topic: "cells"
+  research_topics: ["cells", "nanolasers"]
   title: "Half-Wave Nanolasers and Intracellular Plasmonic Lasing Particles"
   thumbnail: "images/publications/cho-natnano-2025.jpg"
   list_size: compact
@@ -71,7 +71,7 @@
       url: "https://www.ibric.org/bric/hanbitsa/han-interview.do?mode=view&id=95716&authorId=47545#!/list"
 
 - year: "2025"
-  research_topic: "cells"
+  research_topics: ["cells"]
   title: "Wideband Tuning and Deep-Tissue Spectral Detection of Indium Phosphide Nano-Laser Particles"
   thumbnail: "images/publications/cho-advmat-2025.jpg"
   list_preview: "images/publications/cho-advmat-2025-hela.png"
@@ -115,6 +115,7 @@
       url: "https://arxiv.org/abs/2212.13301"
 
 - year: "2023"
+  research_topics: ["cells"]
   title: "Ultrasmall InGa(As)P Dielectric and Plasmonic Nanolasers"
   thumbnail: "images/publications/sarkar-acsnano-2023.jpg"
   thumbnail_alt: "Nanolasers on a substrate and in a Jurkat T cell"
@@ -126,7 +127,7 @@
   pdf: "papers/sarkar_acsnano_2023.pdf"
 
 - year: "2021"
-  research_topic: "nanolasers"
+  research_topics: ["nanolasers"]
   title: "Submicrometer Perovskite Plasmonic Lasers at Room Temperature"
   thumbnail: "images/publications/cho-sciadv-2021.jpg"
   thumbnail_alt: "Perovskite cube and plate on gold substrates"
