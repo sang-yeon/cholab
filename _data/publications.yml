@@ -4,6 +4,7 @@
   banner_summary: "To test how small a laser can be, we demonstrated lasing in a particle about 115 nm long."
   thumbnail: "images/publications/cho-optica-2026.jpg"
   thumbnail_alt: "InP nanolaser on a gold film and an electron micrograph of a nanoscale laser particle"
+  list_panel: { x: 0, y: 0, w: 660, h: 405, source_width: 1025, alt: "Indium phosphide nanolaser on a gold film" }
   authors: "<strong>S. Cho</strong>, S. H. Yun<sup>+</sup>."
   journal_name: "Optica"
   journal_info: "13(12), 2415."
@@ -26,6 +27,7 @@
   banner_summary: "Our lead-free microlasers kept lasing in air at room temperature for over 100 million pump pulses."
   thumbnail: "images/publications/cho-acsphotonics-2026.jpg"
   thumbnail_alt: "Electron micrograph of a tin iodide microplate and optical image of a lasing microlaser"
+  list_panel: { x: 11, y: 5, w: 326, h: 243, source_width: 636, alt: "Electron micrograph of a tin iodide perovskite microplate" }
   authors: "<strong>S. Cho</strong><sup>*</sup>, W. Shao<sup>*</sup>, J. Kim, L. Dou<sup>+</sup>, S. H. Yun<sup>+</sup>."
   journal_name: "ACS Photonics"
   journal_info: "13, 2367–2374."
@@ -47,6 +49,7 @@
   title: "Half-Wave Nanolasers and Intracellular Plasmonic Lasing Particles"
   thumbnail: "images/publications/cho-natnano-2025.jpg"
   thumbnail_alt: "Isolated gold-coated laser particle and its side-view electron micrograph"
+  list_panel: { x: 5, y: 74, w: 216, h: 125, source_width: 733, alt: "Isolated gold-coated laser particle" }
   authors: "<strong>S. Cho</strong>, N. Martino, S. H. Yun."
   journal_name: "Nature Nanotechnology"
   journal_info: "20, 404–410."
@@ -85,6 +88,7 @@
   title: "Noble Metal Coating on Perovskite Microcrystals for Robust and Plasmonic Lasing Applications"
   thumbnail: "images/publications/cho-advoptmat-2025.jpg"
   thumbnail_alt: "Electron micrographs of gold-coated perovskite microcrystals"
+  list_panel: { x: 386, y: 5, w: 308, h: 309, source_width: 700, alt: "Gold-coated perovskite microcrystal" }
   authors: "<strong>S. Cho</strong>, H. Yan, S. H. Yun."
   journal_name: "Advanced Optical Materials"
   journal_info: "13(13), 2403316."
@@ -95,6 +99,7 @@
   title: "Plasmonic Hinge Modes in Metal-coated Nanolasers"
   thumbnail: "images/publications/cho-nanolett-2024.jpg"
   thumbnail_alt: "Bulk, surface and hinge mode field patterns in a metal-coated nanocube"
+  list_panel: { x: 583, y: 82, w: 261, h: 261, source_width: 848, alt: "Light concentrated along the edges of a metal-coated nanocube" }
   authors: "<strong>S. Cho</strong>, Y. Yang, M. Soljačić, S. H. Yun."
   journal_name: "Nano Letters"
   journal_info: "24, 13647–13652."
@@ -109,6 +114,7 @@
   title: "Ultrasmall InGa(As)P Dielectric and Plasmonic Nanolasers"
   thumbnail: "images/publications/sarkar-acsnano-2023.jpg"
   thumbnail_alt: "Nanolasers on a substrate and in a Jurkat T cell"
+  list_panel: { x: 440, y: 71, w: 251, h: 250, source_width: 702, alt: "Nanolasers in Jurkat T cells" }
   authors: "D. Sarkar<sup>*</sup>, <strong>S. Cho</strong><sup>*</sup>, H. Yan, N. Martino, P. Dannenberg, S. H. Yun."
   journal_name: "ACS Nano"
   journal_info: "17, 16048–16055."
@@ -120,6 +126,8 @@
   title: "Submicrometer Perovskite Plasmonic Lasers at Room Temperature"
   thumbnail: "images/publications/cho-sciadv-2021.jpg"
   thumbnail_alt: "Perovskite cube and plate on gold substrates"
+  list_image: "images/publications/cho-sciadv-2021-device.jpg"
+  list_alt: "Electron micrograph of a submicrometer perovskite plasmonic laser"
   authors: "<strong>S. Cho</strong>, Y. Yang, M. Soljačić, S. H. Yun."
   journal_name: "Science Advances"
   journal_info: "7, eabf3362."
@@ -146,6 +154,7 @@
   title: "Poly(catecholamine) Coated CsPbBr3 Perovskite Microlasers: Lasing in Water and Biofunctionalization"
   thumbnail: "images/publications/cho-afm-2021.jpg"
   thumbnail_alt: "Bright-field and fluorescence images of microcrystals and their suspension under UV light"
+  list_panel: { x: 14, y: 216, w: 214, h: 192, source_width: 848, alt: "Green emission from a coated perovskite microcrystal" }
   authors: "<strong>S. Cho</strong>, S. H. Yun."
   journal_name: "Advanced Functional Materials"
   journal_info: "31(27), 2101902."
@@ -156,6 +165,7 @@
   title: "Compact Quantum-Dot Microbeads with Sub-Nanometer Emission Linewidth"
   thumbnail: "images/publications/kim-afm-2021.jpg"
   thumbnail_alt: "Quantum-dot microbeads under fluorescence and laser emission imaging"
+  list_panel: { x: 303, y: 66, w: 250, h: 220, source_width: 610, alt: "Color-coded laser emission from quantum-dot microbeads" }
   authors: "K. H. Kim, P. H. Dannenberg<sup>*</sup>, Y. Hao, <strong>S. Cho</strong>, S. H. Yun."
   journal_name: "Advanced Functional Materials"
   journal_info: "31(48), 2103413."
@@ -165,6 +175,7 @@
   title: "Droplet Microfluidic Generation of a Million Optical Microparticle Barcodes"
   thumbnail: "images/publications/dannenberg-oe-2021.jpg"
   thumbnail_alt: "Flow-focusing junction and barcode droplet formation in the microfluidic device"
+  list_panel: { x: 81, y: 109, w: 256, h: 109, source_width: 351, alt: "Microfluidic junction forming droplets with beads" }
   authors: "P. H. Dannenberg<sup>*</sup>, J. Wang<sup>*</sup>, Y. Zhuo, <strong>S. Cho</strong>, K. H. Kim, S. H. Yun."
   journal_name: "Optics Express"
   journal_info: "29(23), 38109–38118."
@@ -174,6 +185,7 @@
   title: "Conformal Coating of Freestanding Particles by Vapor-Phase Infiltration"
   thumbnail: "images/publications/liapis-admi-2020.jpg"
   thumbnail_alt: "Electron micrographs of particles on a support and an alumina-coated semiconductor cross section"
+  list_panel: { x: 171, y: 3, w: 158, h: 97, source_width: 331, alt: "Cross section of an alumina-coated semiconductor particle" }
   authors: "C. Liapis, A. Subramanian, <strong>S. Cho</strong>, K. Kisslinger, C. Nam<sup>*</sup>, S. H. Yun<sup>*</sup>."
   journal_name: "Advanced Materials Interfaces"
   journal_info: "7(24), 2001323."
@@ -183,6 +195,7 @@
   title: "Structure and Optical Properties of Perovskite-Embedded Dual-Phase Microcrystals Synthesized by Sonochemistry"
   thumbnail: "images/publications/cho-commchem-2020.jpg"
   thumbnail_alt: "Figure 1b. Crystal phases and morphologies at different CsBr and PbBr₂ concentrations"
+  list_panel: { x: 683, y: 279, w: 163, h: 123, source_width: 1041, alt: "Octahedral dual-phase microcrystal from Figure 1b" }
   authors: "<strong>S. Cho</strong>, S. H. Yun."
   journal_name: "Communications Chemistry"
   journal_info: "3, 15."
@@ -210,6 +223,7 @@
   title: "Laser Particle Stimulated Emission Microscopy"
   thumbnail: "images/publications/cho-prl-2016.jpg"
   thumbnail_alt: "Fluorescence, lasing and pump images of a nanowire"
+  list_panel: { x: 264, y: 146, w: 169, h: 211, source_width: 666, alt: "Lasing from a single nanowire" }
   authors: "<strong>S. Cho</strong>, M. Humar, N. Martino, S. H. Yun."
   journal_name: "Physical Review Letters"
   journal_info: "117(19), 193902."
@@ -237,6 +251,7 @@
   title: "Simple Super-resolution Live-Cell Imaging Based on Diffusion-Assisted Förster Resonance Energy Transfer"
   thumbnail: "images/publications/cho-scirep-2013.jpg"
   thumbnail_alt: "Wide-field and dSOFI micrographs of the same cell"
+  list_panel: { x: 305, y: 0, w: 295, h: 297, source_width: 600, alt: "Super-resolution dSOFI image of a cell" }
   authors: "<strong>S. Cho</strong><sup>*</sup>, J. D. Jang<sup>*</sup>, C. Song, H. Lee, P. Ganesan, T.-Y. Yoon, M. W. Kim, M. Choi, H. Ihee, W. D. Heo, Y. K. Park."
   journal_name: "Scientific Reports"
   journal_info: "3(1), 1208."
@@ -267,6 +282,7 @@
   title: "Accurate Ab Initio-Based Force Field for Predictive CO2 Uptake Simulations in MOFs and ZIFs: Development and Applications for MTV-MOFs"
   thumbnail: "images/publications/han-jpcc-2012.jpg"
   thumbnail_alt: "Carbon dioxide uptake curves and functional groups of four metal–organic frameworks"
+  list_panel: { x: 0, y: 36, w: 320, h: 241, source_width: 520, alt: "Carbon dioxide uptake versus pressure for four metal–organic frameworks" }
   authors: "S. S. Han, D. J. Kim, D. H. Jung, <strong>S. Cho</strong>, H. S. Choi, Y. S. Jung."
   journal_name: "Journal of Physical Chemistry C"
   journal_info: "116(38), 20254–20261."

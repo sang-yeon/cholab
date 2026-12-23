@@ -1,5 +1,7 @@
 /* Only loaded by the publications page. */
 .pub-list {
+  --figure-width: min(18%, 138px);
+  --figure-height: clamp(78px, 8vw, 88px);
   margin: 0 auto 32px;
   color: #283541;
   font-size: 15px;
@@ -33,26 +35,40 @@
 }
 .pub-entry {
   display: grid;
-  grid-template-columns: min(21%, 211px) minmax(0, 1fr);
-  gap: clamp(15px, 2vw, 26px);
+  grid-template-columns: var(--figure-width) minmax(0, 1fr);
+  gap: clamp(14px, 1.6vw, 22px);
   align-items: center;
-  padding: 10px 0;
+  padding: 9px 0;
 }
 .pub-figure {
-  display: grid;
-  justify-items: center;
-  align-content: center;
-  gap: 4px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
   cursor: zoom-in;
   min-width: 0;
 }
 .pub-figure img {
   display: block;
   width: 100%;
-  height: clamp(86px, 9vw, 104px);
+  height: var(--figure-height);
   margin: 0;
   border-radius: 0;
   object-fit: contain;
+}
+/* Show a single panel at its native aspect ratio. The link opens the full figure. */
+.pub-panel {
+  position: relative;
+  overflow: hidden;
+  width: min(100%, calc(var(--figure-height) * var(--w) / var(--h)));
+  aspect-ratio: var(--w) / var(--h);
+}
+.pub-panel img {
+  position: absolute;
+  width: calc(100% * var(--source) / var(--w));
+  max-width: none;
+  height: auto;
+  left: calc(-100% * var(--x) / var(--w));
+  top: calc(-100% * var(--y) / var(--h));
 }
 .pub-info { grid-column: 2; overflow-wrap: anywhere; }
 .pub-list h3 {
@@ -85,8 +101,8 @@
 }
 @media (min-width: 860px) {
   .pub-with-video {
-    grid-template-columns: min(21%, 211px) minmax(0, 535px) min(23%, 220px);
-    column-gap: clamp(15px, 2vw, 26px);
+    grid-template-columns: var(--figure-width) minmax(0, 535px) min(23%, 220px);
+    column-gap: clamp(14px, 1.6vw, 22px);
     justify-content: start;
   }
   .pub-video { grid-column: 3; }
@@ -99,14 +115,13 @@
   .pub-index { gap: 0 16px; }
 }
 @media (max-width: 640px) {
-  .pub-list { font-size: 14px; }
+  .pub-list { font-size: 14px; --figure-height: clamp(64px, 19vw, 84px); }
   .pub-key { font-size: 13px; gap: 3px 12px; }
   .pub-list h2 { font-size: 21px; }
   .pub-list h3 { font-size: 17px; grid-column: 1 / -1; grid-row: 1; margin: 0; }
-  .pub-entry { grid-template-columns: 36% minmax(0,1fr); gap: 9px 12px; padding: 13px 0; }
+  .pub-entry { grid-template-columns: min(29%, 110px) minmax(0,1fr); gap: 8px 12px; padding: 11px 0; }
   .pub-info { display: contents; }
   .pub-figure { grid-column: 1; grid-row: 2; }
-  .pub-figure img { height: clamp(70px, 23vw, 108px); }
   .pub-meta { grid-column: 2; grid-row: 2; }
   .pub-links { grid-column: 1 / -1; row-gap: 9px; }
   .pub-links:not(:has(a)) { display: none; }
