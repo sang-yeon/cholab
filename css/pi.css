@@ -18,29 +18,28 @@
 .faculty h1 span { font-size: 17px; font-weight: 400; color: #5d7281; white-space: nowrap; }
 .faculty .faculty-title { font-weight: 600; }
 .faculty address { line-height: 1.45; color: #475f71; font-size: 15px; margin: 13px 0; }
-.faculty summary { display: list-item; cursor: pointer; color: #10476b; font-weight: 600; }
-.faculty summary::marker { font-size: .82em; }
-.faculty details[open] summary { margin-bottom: 12px; }
-.faculty .affiliations { font-size: 15px; }
-.faculty .affiliations li + li { margin-top: 10px; }
+.faculty .affiliations { margin-top: 9px; font-size: 14px; color: #526878; }
+.faculty .affiliations strong { display: block; font-size: 15px; color: #263b4b; margin-bottom: 3px; }
+.faculty .affiliations li + li { margin-top: 3px; }
+.faculty .education-note { display: block; color: #526878; font-size: 14px; margin-top: 4px; }
 .faculty-history h2 { font-size: 22px; margin: 0 0 17px; }
 .faculty-history section + section { margin-top: 28px; }
 .faculty-history h3 { font-size: 18px; margin-bottom: 3px; }
 .faculty .institution {
   display: grid;
-  grid-template-columns: 50px minmax(0,1fr);
+  grid-template-columns: 78px minmax(0,1fr);
   align-items: start;
   gap: 16px;
 }
 .faculty .institution + .institution { margin-top: 19px; }
-.faculty .institution-logo { width: 50px; height: 41px; object-fit: contain; margin-top: 2px; }
-.faculty .institution-logo[src$="kaist.png"] { width: 54px; height: 54px; margin: -4px 0 0 -2px; }
+.faculty .institution-marks { display: flex; align-items: center; justify-content: center; gap: 6px; }
+.faculty .paired .institution-logo { width: 36px; height: 39px; }
+.faculty .institution-logo { justify-self: center; width: 50px; height: 41px; object-fit: contain; margin-top: 2px; }
+.faculty .institution-logo[src$="kaist.png"] { width: 54px; height: 54px; margin: -4px 0 0; }
 .faculty .unit { font-size: 15px; color: #526878; margin-bottom: 3px; }
 .faculty .position { display: grid; grid-template-columns: 1fr max-content; gap: 2px 18px; align-items: baseline; }
 .faculty .roles li + li { margin-top: 4px; }
 .faculty .period { font-size: 15px; color: #526878; font-variant-numeric: tabular-nums; white-space: nowrap; }
-.faculty .faculty-awards { margin-top: 28px; }
-.faculty .running { margin-top: 12px; }
 .faculty-awards li { display: grid; grid-template-columns: 42px 1fr; gap: 10px; align-items: baseline; }
 .faculty-awards li + li { margin-top: 7px; }
 .faculty .running-story { display: grid; grid-template-columns: 40% 1fr; gap: 18px; font-size: 15px; }
@@ -50,9 +49,8 @@
 .faculty .attribution { color: #526878; font-size: 14px; }
 @media (max-width: 960px) {
   .faculty { grid-template-columns: 1fr; gap: 24px; margin-top: 4px; }
-  .faculty-intro { display: grid; grid-template-columns: min(30%,190px) 1fr; gap: 0 20px; }
-  .faculty .faculty-photo { margin: 0; grid-row: span 2; }
-  .faculty .faculty-bio { align-self: end; }
+  .faculty-intro { display: grid; grid-template-columns: min(30%,190px) 1fr; gap: 0 20px; align-items: center; }
+  .faculty .faculty-photo { margin: 0; }
 }
 @media (max-width: 620px) {
   .faculty { font-size: 15px; }
@@ -61,12 +59,14 @@
   .faculty .faculty-bio { align-self: center; }
   .faculty h1 { font-size: 21px; }
   .faculty h1 span { font-size: 15px; }
-  .faculty .affiliations { grid-column: 1/-1; }
+  .faculty .education-note { font-size: 13px; }
   .faculty address { margin: 8px 0 0; font-size: 14px; }
   .faculty-history h2 { font-size: 20px; margin-bottom: 13px; }
   .faculty-history h3 { font-size: 17px; }
   .faculty .position { grid-template-columns: 1fr; gap: 0; }
-  .faculty .institution { grid-template-columns: 42px minmax(0,1fr); gap: 12px; }
+  .faculty .institution { grid-template-columns: 58px minmax(0,1fr); gap: 10px; }
+  .faculty .institution-marks { gap: 4px; }
+  .faculty .paired .institution-logo { width: 27px; height: 30px; }
   .faculty .institution-logo { width: 42px; height: 36px; }
   .faculty .institution-logo[src$="kaist.png"] { width: 46px; height: 46px; }
   .faculty .roles li + li { margin-top: 6px; }

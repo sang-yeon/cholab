@@ -26,18 +26,13 @@ photo: "images/pi/headshot_cho.jpg"
 
 appointments:
   - institution: "Rice University"
-    logo: rice.png
-    unit: "Department of Bioengineering"
+    logos: [rice.png]
+    show_affiliations: true
     roles:
-      - title: "Assistant Professor"
+      - title: "Assistant Professor, Department of Bioengineering"
         period: "Jul 2026 – Present"
-  - institution: "Harvard Medical School"
-    logo: hms.jpg
-    roles:
-      - title: "Assistant Professor"
-        period: "Jun 2025 – Jun 2026"
-  - institution: "Massachusetts General Hospital"
-    logo: mgh.png
+  - institution: "Massachusetts General Hospital / Harvard Medical School"
+    logos: [mgh.png, hms.jpg]
     unit: "Wellman Center for Photomedicine"
     roles:
       - title: "Assistant Professor"
@@ -49,13 +44,14 @@ appointments:
 
 education:
   - institution: "Harvard–MIT Health Sciences and Technology"
-    logo: hst.png
+    logo: hst-full.png
     degree: "Ph.D. in Medical Engineering and Medical Physics"
     period: "2014–2019"
   - institution: "KAIST"
     logo: kaist.png
     degree: "B.S. in Chemistry"
     period: "2008–2014"
+    note: "23-month leave for mandatory military service as a firefighter."
 
 awards:
   - year: "2026"
