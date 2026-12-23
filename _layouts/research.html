@@ -3,8 +3,24 @@ layout: textlay
 ---
 
 <div class="research-page">
-  <link rel="stylesheet" href="{{ site.url }}{{ site.baseurl }}/css/research-papers.css?v=2">
-  <h1 class="research-intro-title">{{ site.data.research.intro_title }}</h1>
+  <link rel="stylesheet" href="{{ site.url }}{{ site.baseurl }}/css/research-papers.css?v=3">
+  <header class="research-heading">
+    <h1 class="research-intro-title">{{ site.data.research.intro_title }}</h1>
+    <section class="sponsorship" aria-labelledby="sponsor-title">
+      <h2 id="sponsor-title">Sponsorship</h2>
+      <div class="sponsor-logos">
+        <a href="https://www.cprit.texas.gov/" target="_blank" rel="noopener noreferrer">
+          <img src="{{ site.url }}{{ site.baseurl }}/images/sponsors/cprit.png" alt="Cancer Prevention and Research Institute of Texas (CPRIT)" width="363" height="60">
+        </a>
+        <a href="https://www.cancer.gov/" target="_blank" rel="noopener noreferrer">
+          <img src="{{ site.url }}{{ site.baseurl }}/images/newspic/NCI.png" alt="National Cancer Institute (NCI)" width="768" height="280">
+        </a>
+        <a href="https://professional.heart.org/en/research-programs" target="_blank" rel="noopener noreferrer">
+          <img src="{{ site.url }}{{ site.baseurl }}/images/sponsors/aha-funded-research.png" alt="American Heart Association (AHA) Funded Research" width="721" height="311">
+        </a>
+      </div>
+    </section>
+  </header>
 
   {% for section in site.data.research.sections %}
   <section class="research-section">
@@ -35,18 +51,5 @@ layout: textlay
     {% endif %}
   </section>
   {% endfor %}
-  <section class="sponsorship" aria-labelledby="sponsor-title">
-    <h2 id="sponsor-title">Sponsorship</h2>
-    <div class="sponsor-logos">
-      <a href="https://www.cprit.texas.gov/" target="_blank" rel="noopener noreferrer">
-        <img src="{{ site.url }}{{ site.baseurl }}/images/sponsors/cprit.png" alt="Cancer Prevention and Research Institute of Texas (CPRIT)" width="363" height="60">
-      </a>
-      <a href="https://www.cancer.gov/" target="_blank" rel="noopener noreferrer">
-        <img src="{{ site.url }}{{ site.baseurl }}/images/newspic/NCI.png" alt="National Cancer Institute (NCI)" width="768" height="280">
-      </a>
-      <a href="https://professional.heart.org/en/research-programs" target="_blank" rel="noopener noreferrer">
-        <img src="{{ site.url }}{{ site.baseurl }}/images/sponsors/aha-funded-research.png" alt="American Heart Association (AHA) Funded Research" width="721" height="311">
-      </a>
-    </div>
-  </section>
+
 </div>
