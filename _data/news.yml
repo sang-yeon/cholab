@@ -1,6 +1,8 @@
 - date: "12.23.2026"
   headline: 'Congratulations to <strong>Dr. Xiao Cheng</strong> on receiving a highly competitive <a href="https://professional.heart.org/en/research-programs/aha-funding-opportunities/postdoctoral-fellowship" target="_blank" rel="noopener noreferrer">American Heart Association (AHA) Postdoctoral Fellowship</a>!'
   image: "images/sponsors/aha-funded-research.png"
+  image_width: 721
+  image_height: 311
   alt: "American Heart Association Funded Research"
   link: "/team/"
 
@@ -37,12 +39,18 @@
   headline: 'Professor Cho was invited to give seminars at Seoul National University Chemical and Biological Engineering (05.19.26), Asan Medical Center (05.21.26), and Samsung Advanced Institute of Technology (SAIT) (05.29.26).'
   images:
     - path: "images/newspic/Asan1.jpg"
+      image_width: 4000
+      image_height: 3000
       width: "300px"
       alt: "Professor Cho giving an invited seminar at Asan Medical Center"
     - path: "images/newspic/Asan3.jpg"
+      image_width: 4000
+      image_height: 3000
       width: "300px"
       alt: "Audience and seminar room during Professor Cho's invited seminar at Asan Medical Center"
     - path: "images/newspic/Asan2.jpg"
+      image_width: 668
+      image_height: 945
       width: "200px"
       alt: "Professor Cho at Asan Medical Center during an invited seminar visit"
   link: "/news/"
@@ -51,6 +59,8 @@
   headline: 'May the 4th be with you! Professor Cho’s work on the world’s smallest laser was featured by Mass General Brigham (MGB) Research.'
   images:
     - path: "images/newspic/MGB_highlight.png"
+      image_width: 1104
+      image_height: 1346
       width: "350px"
       alt: "Mass General Brigham Research highlight featuring Professor Cho's work on the world's smallest laser"
   link: "/news/"
@@ -58,6 +68,8 @@
 - date: "05.01.2026"
   headline: 'Professor Cho’s ACS Photonics paper was featured on <a href="https://pubs.acs.org/toc/apchd5/13/9" target="_blank" rel="noopener noreferrer">the journal front cover</a>!'
   image: "images/newspic/ACS_Photonics_Cover.jpeg"
+  image_width: 2453
+  image_height: 3262
   width: "200px"
   alt: "ACS Photonics journal cover featuring Professor Cho's paper"
   link: "/news/"
@@ -69,6 +81,8 @@
 - date: "04.02.2026"
   headline: 'Professor Cho was invited to give a talk at <a href="https://conference.kobra.kr/html/?pmode=speakers" target="_blank" rel="noopener noreferrer">the Korea Bio Research Association (KOBRA) Conference</a> (05.28.26) in Suwon, Korea.'
   image: "images/newspic/KOBRA.png"
+  image_width: 3022
+  image_height: 1284
   width: "300px"
   alt: "Korea Bio Research Association Conference announcement for Professor Cho's invited talk"
   link: "/news/"
@@ -76,6 +90,8 @@
 - date: "02.01.2026"
   headline: 'Professor Cho was invited to give a talk at <a href="https://metaconferences.org/META26/index.php/META/symposia" target="_blank" rel="noopener noreferrer">META 2026 in Dublin, Ireland</a>!'
   image: "images/newspic/META26.webp"
+  image_width: 680
+  image_height: 309
   width: "300px"
   alt: "META 2026 conference announcement for Professor Cho's invited talk in Dublin"
   link: "/news/"
@@ -87,6 +103,8 @@
 - date: "09.22.2025"
   headline: 'Professor Cho received the <a href="https://reporter.nih.gov/search/73sh_S5jvECDPVpo8TEW6Q/project-details/11112601" target="_blank" rel="noopener noreferrer">K25 Research Grant</a> from the National Cancer Institute.'
   image: "images/newspic/NCI.png"
+  image_width: 768
+  image_height: 280
   width: "200px"
   alt: "National Cancer Institute logo associated with Professor Cho's K25 Research Grant"
   link: "/news/"

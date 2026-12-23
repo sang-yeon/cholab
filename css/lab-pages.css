@@ -82,11 +82,16 @@
 .update-copy p { margin: 0; text-wrap: pretty; }
 .update-copy a { font-weight: 600; }
 .update-images { display: flex; justify-content: center; gap: 10px; width: 260px; }
-.update-images a { min-width: 0; cursor: zoom-in; }
-.update-images img { display: block; width: auto; max-width: 100%; max-height: 155px; margin: 0; border-radius: 2px; }
+.update-images a {
+  --thumb-height: 155px;
+  min-width: 0;
+  width: calc(var(--thumb-height) * var(--ratio));
+  max-width: 100%;
+  cursor: zoom-in;
+}
+.update-images img { display: block; height: auto; max-width: 100%; max-height: var(--thumb-height); object-fit: contain; margin: 0; border-radius: 2px; }
 .update-images.gallery { width: 100%; justify-content: flex-start; align-items: center; }
-.update-body:has(.gallery) { flex-wrap: wrap; gap: 12px; }
-.update-body:has(.gallery) .update-copy { flex-basis: 100%; }
+.update-body:has(.gallery) { display: grid; grid-template-columns: minmax(0, 1fr); gap: 12px; }
 .update-body iframe { display: block; width: 290px; border: 0; border-radius: 6px; aspect-ratio: 16/9; }
 
 /* Recruiting and contact */
@@ -126,9 +131,10 @@
   .update-body iframe, .update-images:not(.gallery) { width: 100%; max-width: 300px; }
   .update-body iframe { height: auto; }
   .update-images:not(.gallery) { justify-content: flex-start; }
-  .update-images.gallery { display: grid; grid-template-columns: 1fr 1fr; gap: 6px; }
-  .update-images img { max-height: 140px; }
-  .update-row { grid-template-columns: 1fr; padding-block: 15px; gap: 5px; }
+  .update-images.gallery { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 6px; }
+  .update-images a { --thumb-height: 140px; }
+  .gallery a:nth-child(3):last-child { grid-area: 1 / 2 / 3 / 3; --thumb-height: 286px; }
+  .update-row { grid-template-columns: minmax(0, 1fr); padding-block: 15px; gap: 5px; }
   .update-row time { font-size: 15px; }
   .person-info, .person-meta { font-size: 14px; }
   .person-role { font-size: 15px; }

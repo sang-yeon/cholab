@@ -7,7 +7,7 @@ permalink: /news/
 ---
 
 {% assign root = site.url | append: site.baseurl %}
-<link rel="stylesheet" href="{{ root }}/css/lab-pages.css?v=8">
+<link rel="stylesheet" href="{{ root }}/css/lab-pages.css?v=9">
 
 <link rel="stylesheet" href="{{ root }}/css/year-index.css?v=1">
 <script defer src="{{ root }}/js/year-index.js?v=1"></script>
@@ -53,10 +53,18 @@ permalink: /news/
           {% elsif article.image or article.images %}
             <div class="update-images{% if article.images.size > 1 %} gallery{% endif %}">
               {% if article.image %}
-                <a href="{{ root }}/{{ article.image }}" target="_blank" rel="noopener noreferrer"><img loading="lazy" src="{{ root }}/{{ article.image }}" alt="{{ article.alt | escape }}"></a>
+                <a href="{{ root }}/{{ article.image }}" target="_blank" rel="noopener noreferrer"
+                   {% if article.image_width %}style="--ratio: {{ article.image_width }} / {{ article.image_height }}"{% endif %}>
+                  <img loading="lazy" src="{{ root }}/{{ article.image }}" alt="{{ article.alt | escape }}"
+                       {% if article.image_width %}width="{{ article.image_width }}" height="{{ article.image_height }}"{% endif %}>
+                </a>
               {% endif %}
               {% for img in article.images %}
-                <a href="{{ root }}/{{ img.path }}" target="_blank" rel="noopener noreferrer"><img loading="lazy" src="{{ root }}/{{ img.path }}" alt="{{ img.alt | escape }}"></a>
+                <a href="{{ root }}/{{ img.path }}" target="_blank" rel="noopener noreferrer"
+                   {% if img.image_width %}style="--ratio: {{ img.image_width }} / {{ img.image_height }}"{% endif %}>
+                  <img loading="lazy" src="{{ root }}/{{ img.path }}" alt="{{ img.alt | escape }}"
+                       {% if img.image_width %}width="{{ img.image_width }}" height="{{ img.image_height }}"{% endif %}>
+                </a>
               {% endfor %}
             </div>
           {% endif %}
