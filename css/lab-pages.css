@@ -153,3 +153,66 @@
   border: 1px solid var(--line);
   border-radius: 0;
 }
+
+/* Latest news and the public Instagram profile */
+.home-columns, .news-lead {
+  display: grid;
+  grid-template-columns: minmax(0,1fr) 360px;
+  align-items: start;
+  column-gap: clamp(28px, 3.6vw, 54px);
+}
+.home-columns { padding: 0 16px 30px; }
+.home-columns > *, .news-lead > * { min-width: 0; }
+.home-columns #homeid .home-carousel-wrapper { width: 100% !important; max-width: none !important; }
+.feed-heading {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 6px;
+  flex-wrap: wrap;
+  border-bottom: 2px solid #a1b6c6;
+  padding-bottom: 5px;
+  margin: 14px 0;
+}
+.feed-heading h2, .lab-news .feed-heading h2:first-of-type {
+  font-size: 23px;
+  line-height: 1.2;
+  font-weight: 500;
+  color: #18364d;
+  border: none;
+  margin: 0;
+  padding: 0;
+}
+.feed-heading a, .recent-news strong { font-size: 15px; font-weight: 600; }
+.recent-news { font-size: 16px; line-height: 1.45; }
+.recent-news strong { color: #40637a; }
+.recent-news article p { margin: 3px 0 15px; }
+.labstagram { scroll-margin-top: 98px; width: 100%; max-width: 460px; margin: 0 auto; container-type: inline-size; }
+.labstagram iframe {
+  display: block;
+  background: white;
+  width: 100%;
+  border: 0;
+  height: 450px;
+  height: calc(66.67cqw + 213px);
+}
+.home-links { margin-top: 20px; border-top: 1px solid #dbe3e9; padding-top: 10px; font-size: 16px; }
+.news-years .feed-jump { margin-left: auto; }
+.news-lead { border-bottom: 1px solid var(--line); }
+.news-lead .update-row { grid-template-columns: 64px minmax(0,1fr); gap: 10px; }
+.news-lead .update-body { gap: 16px; }
+.news-lead .update-images:not(.gallery), .news-lead .update-body iframe { width: 38%; height: auto; }
+@media (max-width: 1050px) {
+  .home-columns, .news-lead { grid-template-columns: minmax(0,1fr); }
+  .news-lead .labstagram { margin-bottom: 20px; }
+  #newsid { display: grid; grid-template-columns: minmax(0,1fr) 340px; column-gap: 32px; }
+  #newsid .labstagram { grid-row: span 2; }
+}
+@media (max-width: 820px) {
+  #newsid { display: block; }
+  .home-columns { padding: 0 15px; }
+}
+@media (max-width: 660px) {
+  .news-lead .update-row { grid-template-columns: 1fr; gap: 5px; }
+  .news-lead .update-images:not(.gallery), .news-lead .update-body iframe { width: 100%; }
+}

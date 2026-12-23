@@ -10,7 +10,7 @@ sections:
     image_height: 1128
     image_alt: "A single cell tracked through migration, interaction, division, and fate."
     text:
-      - "We use laser particles as optical tags to track individual cells as they move, interact, and divide."
+      - "Tiny laser particles give cells distinct optical barcodes. We read these barcodes to follow individual cells as they move, interact, and divide."
 
   - question: "How small can a laser be?"
     topic: "nanolasers"
@@ -19,7 +19,7 @@ sections:
     image_height: 864
     image_alt: "Laser cavity sizes from a meter-scale gas laser to a half-wavelength nanolaser."
     text:
-      - "We build lasers smaller than the wavelength of their own light to test the limits of optical confinement."
+      - "Each barcode needs a laser small enough to fit inside a cell yet bright enough to read. We explore that limit by building lasers smaller than the wavelength of the light they emit."
 
   - question: "Can we predict how complex systems behave?"
     topic: "computation"
@@ -28,4 +28,4 @@ sections:
     image_height: 740
     image_alt: "Observation, learning, simulation, and design in an iterative experimental workflow."
     text:
-      - "We combine experiments, simulations, and machine learning to predict how biological and physical systems respond to change."
+      - "Repeated readings reveal each cell’s history. We combine these histories with simulations and machine learning to predict how a population of interacting cells will respond to change."

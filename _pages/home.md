@@ -10,7 +10,7 @@ permalink: /
 
 At Rice University, we build nanolasers small enough to fit inside living cells. We use light and computation to follow individual cells over time and study how they move, interact, and divide.
 
-[Explore our research →]({{ site.url }}{{ site.baseurl }}/research/)
+[Explore our research →]({{ site.url }}{{ site.baseurl }}/research/?v=20261223e)
 
 <div class="home-carousel-wrapper" markdown="0">
 

@@ -1,33 +1,24 @@
-<div class="well">
-  <h4>Latest Updates</h4>
-
-  <p style="margin-bottom: 18px;">
-    <strong>Now recruiting:</strong>
-    postdocs, graduate students, and undergraduates.
-    <br>
-    <a href="{{ site.url }}{{ site.baseurl }}/openings/">Openings / Contact →</a>
-  </p>
-
-  <hr style="margin: 18px 0;">
-
-  <div style="display:flex; align-items:center; gap:6px; flex-wrap:wrap; margin-bottom:12px;">
-    <h4 style="margin:0;">News</h4>
-    {% include instagram.html label="@ricecholab" %}
+<section class="recent-news" aria-labelledby="home-news">
+  <div class="feed-heading">
+    <h2 id="home-news">News</h2>
+    <a href="{{ site.url }}{{ site.baseurl }}/news/?v=20261223e">All news →</a>
   </div>
-
   {% for article in site.data.news limit:2 %}
-  <div style="margin-bottom: 14px;">
+  <article>
     <strong>{{ article.date }}</strong>
     {{ article.headline | markdownify }}
-  </div>
+  </article>
   {% endfor %}
+</section>
 
-  <p style="margin-top: 8px; margin-bottom: 20px;">
-    <a href="{{ site.url }}{{ site.baseurl }}/news/?v=20261223d">See more news →</a>
+{% include labstagram.html %}
+
+<div class="home-links">
+  <h4>Now recruiting</h4>
+  <p>We welcome postdocs, graduate students, and undergraduates.<br>
+    <a href="{{ site.url }}{{ site.baseurl }}/openings/">Openings / Contact →</a>
   </p>
-
-  <hr style="margin: 20px 0;">
-
+  <hr>
   <h4>Follow on X</h4>
 
   <a class="twitter-timeline"

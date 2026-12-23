@@ -2,9 +2,8 @@
 layout: default
 ---
 
-<div id="homeid" class="col-sm-9">
-  {{ content }}
-</div>
-<div id="newsid" class="col-sm-3">
-  {% include news.html %}
+<link rel="stylesheet" href="{{ site.url }}{{ site.baseurl }}/css/lab-pages.css?v=4">
+<div class="home-columns">
+  <div id="homeid">{{ content }}</div>
+  <div id="newsid">{% include news.html %}</div>
 </div>
