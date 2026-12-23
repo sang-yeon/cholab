@@ -1,0 +1,51 @@
+{% assign root = site.url | append: site.baseurl %}
+{% assign latest = site.data.news | first %}
+{% assign paper = site.data.publications | first %}
+{% assign news_image = latest.image | default: latest.images.first.path | default: "images/main/rice1.jpeg" %}
+{% assign figure = paper.thumbnail | default: paper.image | default: paper.images.first.path %}
+<section class="highlights" aria-label="Cho Lab highlights" aria-roledescription="carousel">
+  <div class="highlight-stage">
+    {% for i in (1..4) %}
+      <figure data-slide="Campus" class="campus-slide{% if forloop.first %} is-visible{% endif %}">
+        <img src="{{ root }}/images/main/rice{{ i }}.jpeg" alt="Rice University campus, photograph {{ i }} by Sangyeon Cho">
+        <figcaption>Photo by Sangyeon Cho</figcaption>
+      </figure>
+    {% endfor %}
+    <article data-slide="News" class="feature-slide">
+      <div>
+        <span class="feature-kicker">Latest news · {{ latest.date }}</span>
+        <p>{{ latest.headline }}</p>
+        <a href="{{ root }}/news/?v=20261223f">All news →</a>
+      </div>
+      <img src="{{ root }}/{{ news_image }}" alt="{{ latest.alt | default: latest.images.first.alt | escape }}">
+    </article>
+    <article data-slide="Publications" class="feature-slide">
+      <div>
+        <span class="feature-kicker">{{ paper.journal_name }} · {{ paper.year }}</span>
+        <h2><a href="{{ paper.link | escape }}" target="_blank" rel="noopener noreferrer">{{ paper.title }}</a></h2>
+        <a href="{{ root }}/publications/?v=20261223f">All publications →</a>
+      </div>
+      {% if figure %}<img src="{{ root }}/{{ figure }}" alt="{{ paper.thumbnail_alt | default: paper.title | escape }}">{% endif %}
+    </article>
+    <article data-slide="Labstagram" class="feature-slide social-slide">
+      <div>
+        <span class="feature-kicker">Labstagram</span>
+        <h2>Life in the Cho Lab</h2>
+        <a href="{{ root }}/labstagram/">View the gallery →</a>
+      </div>
+      <div class="labstagram">{% include instagram-feed.html %}</div>
+    </article>
+  </div>
+  <div class="highlight-controls">
+    <div class="slide-names">
+      {% assign labels = "Campus,News,Publications,Labstagram" | split: "," %}
+      {% for label in labels %}<button type="button" data-select="{{ label }}" aria-pressed="{{ forloop.first }}">{{ label }}</button>{% endfor %}
+    </div>
+    <div class="transport">
+      <button type="button" data-step="-1" aria-label="Previous slide">‹</button>
+      <button type="button" class="play-toggle" aria-label="Pause slideshow">Ⅱ</button>
+      <button type="button" data-step="1" aria-label="Next slide">›</button>
+    </div>
+  </div>
+</section>
+<script defer src="{{ root }}/js/highlights.js?v=1"></script>

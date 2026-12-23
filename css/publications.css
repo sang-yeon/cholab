@@ -89,8 +89,9 @@
 }
 @media (min-width: 860px) {
   .pub-with-video {
-    grid-template-columns: min(21%, 211px) minmax(0, 1fr) min(23%, 220px);
+    grid-template-columns: min(21%, 211px) minmax(0, 535px) min(23%, 220px);
     column-gap: clamp(15px, 2vw, 26px);
+    justify-content: start;
   }
   .pub-video { grid-column: 3; }
 }

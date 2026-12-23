@@ -1,33 +1,14 @@
 <section class="recent-news" aria-labelledby="home-news">
   <div class="feed-heading">
     <h2 id="home-news">News</h2>
-    <a href="{{ site.url }}{{ site.baseurl }}/news/?v=20261223e">All news →</a>
+    <a href="{{ site.url }}{{ site.baseurl }}/news/?v=20261223f">All news →</a>
   </div>
+  <div class="home-news-list">
   {% for article in site.data.news limit:2 %}
   <article>
     <strong>{{ article.date }}</strong>
     {{ article.headline | markdownify }}
   </article>
   {% endfor %}
+  </div>
 </section>
-
-{% include labstagram.html %}
-
-<div class="home-links">
-  <h4>Now recruiting</h4>
-  <p>We welcome postdocs, graduate students, and undergraduates.<br>
-    <a href="{{ site.url }}{{ site.baseurl }}/openings/">Openings / Contact →</a>
-  </p>
-  <hr>
-  <h4>Follow on X</h4>
-
-  <a class="twitter-timeline"
-     href="https://twitter.com/Cholab_Rice?ref_src=twsrc%5Etfw"
-     data-height="500"
-     data-theme="light"
-     data-chrome="nofooter noborders">
-     Tweets by Cholab_Rice
-  </a>
-
-  <script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>
-</div>

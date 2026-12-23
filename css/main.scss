@@ -1181,3 +1181,18 @@ figcaption,
 .alumni-only .team-photo-toggle {
   display: none !important;
 }
+
+
+/* Keep the logo and nine destinations on one line above the mobile menu. */
+@media (min-width: 768px) and (max-width: 1270px) {
+  .navbar-container.container-fluid { width: calc(100% - 32px); }
+  .logo-brand .navbar-logo { height: 33px !important; }
+  .navbar-nav > li > a { padding-left: 9px; padding-right: 9px; font-size: 15px; }
+}
+@media (min-width: 768px) and (max-width: 976px) {
+  .logo-brand .navbar-logo { height: 23px !important; }
+  .navbar-nav > li > a { padding: 30px 5px; font-size: 13px; }
+}
+@media (max-width: 420px) {
+  .logo-brand .navbar-logo { height: min(9vw, 34px) !important; }
+}

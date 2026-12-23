@@ -7,7 +7,7 @@ permalink: /news/
 ---
 
 {% assign root = site.url | append: site.baseurl %}
-<link rel="stylesheet" href="{{ root }}/css/lab-pages.css?v=4">
+<link rel="stylesheet" href="{{ root }}/css/lab-pages.css?v=5">
 
 <div class="lab-news" markdown="0">
   <h1 class="sr-only">Lab news</h1>
@@ -61,5 +61,15 @@ permalink: /news/
         {% endif %}
       </div>
     </article>
+    {% if forloop.index == 4 %}
+      </div>
+      {% include labstagram.html %}
+      </div>
+    {% endif %}
   {% endfor %}
+  {% if site.data.news.size < 4 %}
+    </div>
+    {% include labstagram.html %}
+    </div>
+  {% endif %}
 </div>

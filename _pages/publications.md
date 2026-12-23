@@ -11,7 +11,7 @@ permalink: /publications/
 {% assign years = papers | map: "year" | uniq %}
 
 <div class="pub-list" markdown="0">
-  <link rel="stylesheet" href="{{ root }}/css/publications.css?v=3">
+  <link rel="stylesheet" href="{{ root }}/css/publications.css?v=4">
   <nav class="pub-index" aria-label="Publication years and links">
     {% for year in years %}<a href="#year-{{ year }}">{{ year }}</a>{% endfor %}
     <a href="#patents">Patents</a>

@@ -1,9 +1,7 @@
 <aside class="labstagram" id="labstagram" aria-labelledby="labstagram-title">
   <div class="feed-heading">
-    <h2 id="labstagram-title">Labstagram</h2>
+    <h2 id="labstagram-title"><a href="{{ site.url }}{{ site.baseurl }}/labstagram/">Labstagram →</a></h2>
     {% include instagram.html label="@ricecholab" %}
   </div>
-  <iframe src="https://www.instagram.com/ricecholab/embed/"
-          title="Latest Instagram posts from Cho Lab at Rice University"
-          loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+  {% include instagram-feed.html %}
 </aside>

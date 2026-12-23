@@ -1,9 +1,10 @@
 ---
 layout: default
 ---
-
-<link rel="stylesheet" href="{{ site.url }}{{ site.baseurl }}/css/lab-pages.css?v=4">
-<div class="home-columns">
+<link rel="stylesheet" href="{{ site.url }}{{ site.baseurl }}/css/lab-pages.css?v=5">
+<link rel="stylesheet" href="{{ site.url }}{{ site.baseurl }}/css/highlights.css?v=1">
+<main class="home-page">
   <div id="homeid">{{ content }}</div>
+  {% include highlights.html %}
   <div id="newsid">{% include news.html %}</div>
-</div>
+</main>
