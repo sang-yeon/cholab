@@ -6,23 +6,21 @@ sitemap: false
 permalink: /pi/
 ---
 
-<h1 style="font-size: 28px; font-weight: 500; margin-bottom: 28px;">Principal Investigator</h1>
-
 <div style="display: flex; gap: 28px; align-items: flex-start; flex-wrap: wrap; margin-top: 20px; margin-bottom: 44px;">
 
 {% if site.data.pi.photo %}
-<div style="flex: 0 0 auto;">
+<div style="flex: 0 0 auto; max-width: 100%;">
 <img src="{{ site.url }}{{ site.baseurl }}/{{ site.data.pi.photo }}"
-     alt=""
-     style="width: {{ site.data.pi.photo_width | default: '260px' }}; height: auto; border-radius: 6px; display: block; margin: 0 !important; padding: 0 !important;">
+     alt="{{ site.data.pi.name | escape }}"
+     style="max-width: 100%; width: {{ site.data.pi.photo_width | default: '260px' }}; height: auto; border-radius: 6px; display: block; margin: 0 !important; padding: 0 !important;">
 </div>
 {% endif %}
 
-<div style="flex: 1; min-width: 280px; padding-top: 0;">
+<div style="flex: 1; min-width: min(280px, 100%); padding-top: 0;">
 
-<h2 style="font-size: 28px; font-weight: 500; margin-top: 0; margin-bottom: 16px; line-height: 1.2;">
+<h1 style="font-size: 28px; font-weight: 500; margin-top: 0; margin-bottom: 16px; line-height: 1.2;">
 {{ site.data.pi.name }}
-</h2>
+</h1>
 
 <p style="margin-top: 0; margin-bottom: 16px; line-height: 1.55;">
 <strong>{{ site.data.pi.title }}</strong><br>
