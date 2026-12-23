@@ -130,8 +130,9 @@
   title: "Submicrometer Perovskite Plasmonic Lasers at Room Temperature"
   thumbnail: "images/publications/cho-sciadv-2021.jpg"
   thumbnail_alt: "Perovskite cube and plate on gold substrates"
-  list_image: "images/publications/cho-sciadv-2021-modes.jpg"
-  list_panel: { x: 118, y: 10, w: 429, h: 452, source_width: 590, alt: "Two lasing peaks from a submicrometer perovskite laser (Fig. 1B)" }
+  list_preview: "images/publications/cho-sciadv-2021-fig1.jpg"
+  list_size: compact
+  list_panel: { x: 0, y: 0, w: 282, h: 182, source_width: 1561, alt: "Perovskite nanocube on a gold substrate (Fig. 1A)" }
   authors: "<strong>S. Cho</strong>, Y. Yang, M. Soljačić, S. H. Yun."
   journal_name: "Science Advances"
   journal_info: "7, eabf3362."
