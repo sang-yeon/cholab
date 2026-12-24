@@ -14,7 +14,8 @@ img {
 
 /* Body spacing below fixed navbar */
 body {
-  padding-top: 100px;
+  --header-offset: 108px;
+  padding-top: var(--header-offset);
 }
 
 /* Figure captions */
@@ -30,7 +31,7 @@ figcaption {
 /* Top navigation bar */
 .navbar {
   min-height: 80px;
-  padding-block: 5px;
+  padding-block: 9px;
   background-color: #ffffff;
   border: none;
   border-bottom: 1px solid #e5e5e5;
@@ -331,7 +332,7 @@ firstp {
 /* Mobile */
 @media (max-width: 768px) {
   body {
-    padding-top: 80px;
+    --header-offset: 88px;
   }
 
   .navbar-container,

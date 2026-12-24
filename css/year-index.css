@@ -1,6 +1,6 @@
 /* Shared year navigation for News and Publications. */
 .year-archive {
-  --year-offset: 100px;
+  --year-offset: var(--header-offset, 108px);
   --year-gap: clamp(18px, 2vw, 28px);
   display: grid;
   grid-template-columns: calc(3.6em + var(--year-gap)) minmax(0, 1fr);
@@ -34,7 +34,7 @@
 .year-archive .year-index a:focus-visible { outline: 2px solid #08618a; outline-offset: -2px; }
 .year-content [id] { scroll-margin-top: var(--year-offset); }
 @media (max-width: 768px) {
-  .year-archive { --year-offset: 80px; --year-gap: 15px; }
+  .year-archive { --year-gap: 15px; }
   .year-index a { font-size: 15px; }
 }
 @media (max-width: 660px) {

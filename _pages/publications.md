@@ -11,7 +11,7 @@ permalink: /publications/
 {% assign years = papers | map: "year" | uniq %}
 
 <link rel="stylesheet" href="{{ root }}/css/publications.css?v=10">
-<link rel="stylesheet" href="{{ root }}/css/year-index.css?v=2">
+<link rel="stylesheet" href="{{ root }}/css/year-index.css?v=3">
 <script defer src="{{ root }}/js/year-index.js?v=1"></script>
 
 <div class="pub-list year-archive" markdown="0">
