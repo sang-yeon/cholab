@@ -62,6 +62,7 @@ permalink: /pi/
         <div>
           <h3>{{ school.institution }}</h3>
           <div class="position"><span>{{ school.degree }}</span><span class="period">{{ school.period }}</span></div>
+          {% if school.honors %}<em lang="la" class="education-note">{{ school.honors | escape }}</em>{% endif %}
           {% if school.note %}<small class="education-note">{{ school.note }}</small>{% endif %}
         </div>
       </article>
