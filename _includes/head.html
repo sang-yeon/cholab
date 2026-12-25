@@ -7,6 +7,14 @@
 
   <meta name="description" content="{% if page.excerpt %}{{ page.excerpt | strip_html | strip_newlines | truncate: 160 }}{% else %}{{ site.description | escape }}{% endif %}">
 
+  <!-- Reserve the scrollbar before the header and page content first paint. -->
+  <style>
+    html { overflow-y: scroll; }
+    @supports (scrollbar-gutter: stable) {
+      html { overflow-y: auto; scrollbar-gutter: stable; }
+    }
+  </style>
+
   <link rel="stylesheet" href="{{ "/css/main.css?v=23" | prepend: site.baseurl | prepend: site.url }}">
 
   <link rel="canonical" href="{{ page.url | replace:'index.html','' | prepend: site.baseurl | prepend: site.url }}">
